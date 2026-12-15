@@ -1,0 +1,43 @@
+*{box-sizing:border-box}
+:root{--ink:#142e4b;--blue:#1354bd;--yellow:#ffce55}
+body{margin:0;background:#fff9e9;color:var(--ink);font:17px/1.5 ui-rounded,"Hiragino Maru Gothic ProN","Avenir Next",system-ui,sans-serif}
+header,footer,nav,.brand,.counter,.tag,.cta{display:flex;align-items:center;gap:1rem}
+header,footer,.counter{justify-content:space-between}
+header,footer,.hero{max-width:1240px;margin:auto;padding:20px 5%}
+a{color:inherit;text-underline-offset:4px}
+.brand{text-decoration:none;font-size:26px;font-weight:900;letter-spacing:-1.3px;gap:10px}
+.brand img{border-radius:12px}
+header nav{font-weight:650;font-size:15px}
+button,select{font:inherit;font-weight:750;color:inherit;border:2px solid var(--ink);cursor:pointer;background:white;border-radius:14px;padding:.6em 1em}
+select{padding:.5em .6em}
+main{background:linear-gradient(#588cc518 1px,transparent 1px),linear-gradient(90deg,#588cc518 1px,transparent 1px),#d6ebff;background-size:32px 32px;border-block:2px solid}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:8%;align-items:center;min-height:650px;padding-block:66px}
+.tag{width:fit-content;font-size:13px;letter-spacing:1.4px;text-transform:uppercase;font-weight:850;gap:10px}
+i{width:22px;height:19px;border-left:3px solid;background:#e64e5a;clip-path:polygon(0 0,100% 0,76% 30%,100% 63%,12% 63%,12% 100%,0 100%)}
+h1,h2{font-weight:900;line-height:1.02;text-wrap:balance;margin:0;letter-spacing:-.045em}
+h1{font-size:clamp(50px,6.3vw,84px);margin:22px 0 14px;overflow-wrap:anywhere}
+p{font-size:clamp(18px,1.7vw,22px);max-width:42ch}
+.cta{font-size:18px;font-weight:800;display:inline-flex;padding:14px 22px;border-radius:17px;background:var(--blue);color:white;box-shadow:0 5px var(--ink);border:2px solid var(--ink);text-decoration:none;margin:10px 0}
+.cta span{font-size:22px}
+small{display:block;font-weight:600;margin-top:8px}
+article{position:relative;background:#fffdf6;border:2.5px solid;border-radius:30px;box-shadow:6px 8px var(--ink);padding:26px 30px;text-align:center}
+article:before{content:"";position:absolute;width:110px;height:32px;top:-17px;left:calc(50% - 55px);background:#ffce55d9;transform:rotate(-5deg);border-inline:2px dotted #fff7cc}
+.counter{font-size:14px}
+.counter b:first-child{background:#c9f0e1;padding:3px 13px;border-radius:30px}
+article h2{font-size:25px;margin:17px 0}
+.stage{height:169px;display:grid;place-items:center;background:#f2eddf;border-radius:16px}
+.stage img{width:90%;height:132px;object-fit:contain;filter:drop-shadow(1px 3px 3px #132f4830)}
+#options{display:grid;gap:10px;margin-top:18px}
+button{padding:.55em;box-shadow:0 3px var(--ink)}
+button:hover:not(:disabled),#next{background:var(--yellow)}
+button:active:not(:disabled){transform:translateY(3px);box-shadow:none}
+button.right{background:#80e0af}
+button.wrong{background:#ffb4ad}
+#answer:not(:empty){margin:16px auto 9px;font-weight:700}
+.show{background:#fff9e9;text-align:center;border-top:2px solid;padding:70px 5%}
+.show h2{font-size:clamp(32px,4vw,55px)}
+.show p{margin:22px auto;max-width:58ch}
+.shots{display:flex;gap:2.5%;margin:42px auto;max-width:890px}
+.shots img{width:31.66%;height:auto;border-radius:22px;border:2px solid;box-shadow:3px 5px}
+footer,footer nav{flex-wrap:wrap;font-size:14px}
+@media(max-width:780px){.hero{display:flex;flex-direction:column;gap:48px;padding-block:40px}.intro,article{width:min(100%,500px)}.brand{font-size:21px}.brand img{width:37px;height:37px}header nav>a{display:none}header nav{font-size:14px}article{padding:22px 18px}.show{padding:45px 5%}.shots{overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding-bottom:14px}.shots img{width:71%;scroll-snap-align:center}.cta{font-size:16px;padding:12px 15px}footer nav{gap:10px}h1{font-size:clamp(43px,11vw,60px)}}

@@ -1,0 +1,486 @@
+{
+ "br": [
+  {
+   "pt": "Brasil",
+   "en": "Brazil",
+   "es": "Brasil",
+   "fr": "Brésil",
+   "de": "Brasilien",
+   "ja": "ブラジル",
+   "ko": "브라질",
+   "it": "Brasile"
+  },
+  {
+   "pt": "Brasília",
+   "en": "Brasília",
+   "es": "Brasilia",
+   "fr": "Brasilia",
+   "de": "Brasília",
+   "ja": "ブラジリア",
+   "ko": "브라질리아",
+   "it": "Brasilia"
+  }
+ ],
+ "jp": [
+  {
+   "pt": "Japão",
+   "en": "Japan",
+   "es": "Japón",
+   "fr": "Japon",
+   "de": "Japan",
+   "ja": "日本",
+   "ko": "일본",
+   "it": "Giappone"
+  },
+  {
+   "pt": "Tóquio",
+   "en": "Tokyo",
+   "es": "Tokio",
+   "fr": "Tokyo",
+   "de": "Tokio",
+   "ja": "東京",
+   "ko": "도쿄",
+   "it": "Tokyo"
+  }
+ ],
+ "it": [
+  {
+   "pt": "Itália",
+   "en": "Italy",
+   "es": "Italia",
+   "fr": "Italie",
+   "de": "Italien",
+   "ja": "イタリア",
+   "ko": "이탈리아",
+   "it": "Italia"
+  },
+  {
+   "pt": "Roma",
+   "en": "Rome",
+   "es": "Roma",
+   "fr": "Rome",
+   "de": "Rom",
+   "ja": "ローマ",
+   "ko": "로마",
+   "it": "Roma"
+  }
+ ],
+ "fr": [
+  {
+   "pt": "França",
+   "en": "France",
+   "es": "Francia",
+   "fr": "France",
+   "de": "Frankreich",
+   "ja": "フランス",
+   "ko": "프랑스",
+   "it": "Francia"
+  },
+  {
+   "pt": "Paris",
+   "en": "Paris",
+   "es": "París",
+   "fr": "Paris",
+   "de": "Paris",
+   "ja": "パリ",
+   "ko": "파리",
+   "it": "Parigi"
+  }
+ ],
+ "pt": [
+  {
+   "pt": "Portugal",
+   "en": "Portugal",
+   "es": "Portugal",
+   "fr": "Portugal",
+   "de": "Portugal",
+   "ja": "ポルトガル",
+   "ko": "포르투갈",
+   "it": "Portogallo"
+  },
+  {
+   "pt": "Lisboa",
+   "en": "Lisbon",
+   "es": "Lisboa",
+   "fr": "Lisbonne",
+   "de": "Lissabon",
+   "ja": "リスボン",
+   "ko": "리스본",
+   "it": "Lisbona"
+  }
+ ],
+ "de": [
+  {
+   "pt": "Alemanha",
+   "en": "Germany",
+   "es": "Alemania",
+   "fr": "Allemagne",
+   "de": "Deutschland",
+   "ja": "ドイツ",
+   "ko": "독일",
+   "it": "Germania"
+  },
+  {
+   "pt": "Berlim",
+   "en": "Berlin",
+   "es": "Berlín",
+   "fr": "Berlin",
+   "de": "Berlin",
+   "ja": "ベルリン",
+   "ko": "베를린",
+   "it": "Berlino"
+  }
+ ],
+ "ca": [
+  {
+   "pt": "Canadá",
+   "en": "Canada",
+   "es": "Canadá",
+   "fr": "Canada",
+   "de": "Kanada",
+   "ja": "カナダ",
+   "ko": "캐나다",
+   "it": "Canada"
+  },
+  {
+   "pt": "Ottawa",
+   "en": "Ottawa",
+   "es": "Ottawa",
+   "fr": "Ottawa",
+   "de": "Ottawa",
+   "ja": "オタワ",
+   "ko": "오타와",
+   "it": "Ottawa"
+  }
+ ],
+ "in": [
+  {
+   "pt": "Índia",
+   "en": "India",
+   "es": "India",
+   "fr": "Inde",
+   "de": "Indien",
+   "ja": "インド",
+   "ko": "인도",
+   "it": "India"
+  },
+  {
+   "pt": "Nova Délhi",
+   "en": "New Delhi",
+   "es": "Nueva Delhi",
+   "fr": "New Delhi",
+   "de": "Neu-Delhi",
+   "ja": "ニューデリー",
+   "ko": "뉴델리",
+   "it": "Nuova Delhi"
+  }
+ ],
+ "kr": [
+  {
+   "pt": "Coreia do Sul",
+   "en": "South Korea",
+   "es": "Corea del Sur",
+   "fr": "Corée du Sud",
+   "de": "Südkorea",
+   "ja": "韓国",
+   "ko": "대한민국",
+   "it": "Corea del Sud"
+  },
+  {
+   "pt": "Seul",
+   "en": "Seoul",
+   "es": "Seúl",
+   "fr": "Séoul",
+   "de": "Seoul",
+   "ja": "ソウル",
+   "ko": "서울",
+   "it": "Seul"
+  }
+ ],
+ "ar": [
+  {
+   "pt": "Argentina",
+   "en": "Argentina",
+   "es": "Argentina",
+   "fr": "Argentine",
+   "de": "Argentinien",
+   "ja": "アルゼンチン",
+   "ko": "아르헨티나",
+   "it": "Argentina"
+  },
+  {
+   "pt": "Buenos Aires",
+   "en": "Buenos Aires",
+   "es": "Buenos Aires",
+   "fr": "Buenos Aires",
+   "de": "Buenos Aires",
+   "ja": "ブエノスアイレス",
+   "ko": "부에노스아이레스",
+   "it": "Buenos Aires"
+  }
+ ],
+ "mx": [
+  {
+   "pt": "México",
+   "en": "Mexico",
+   "es": "México",
+   "fr": "Mexique",
+   "de": "Mexiko",
+   "ja": "メキシコ",
+   "ko": "멕시코",
+   "it": "Messico"
+  },
+  {
+   "pt": "Cidade do México",
+   "en": "Mexico City",
+   "es": "Ciudad de México",
+   "fr": "Mexico",
+   "de": "Mexiko-Stadt",
+   "ja": "メキシコシティ",
+   "ko": "멕시코시티",
+   "it": "Città del Messico"
+  }
+ ],
+ "au": [
+  {
+   "pt": "Austrália",
+   "en": "Australia",
+   "es": "Australia",
+   "fr": "Australie",
+   "de": "Australien",
+   "ja": "オーストラリア",
+   "ko": "오스트레일리아",
+   "it": "Australia"
+  },
+  {
+   "pt": "Camberra",
+   "en": "Canberra",
+   "es": "Canberra",
+   "fr": "Canberra",
+   "de": "Canberra",
+   "ja": "キャンベラ",
+   "ko": "캔버라",
+   "it": "Canberra"
+  }
+ ],
+ "es": [
+  {
+   "pt": "Espanha",
+   "en": "Spain",
+   "es": "España",
+   "fr": "Espagne",
+   "de": "Spanien",
+   "ja": "スペイン",
+   "ko": "스페인",
+   "it": "Spagna"
+  },
+  {
+   "pt": "Madri",
+   "en": "Madrid",
+   "es": "Madrid",
+   "fr": "Madrid",
+   "de": "Madrid",
+   "ja": "マドリード",
+   "ko": "마드리드",
+   "it": "Madrid"
+  }
+ ],
+ "se": [
+  {
+   "pt": "Suécia",
+   "en": "Sweden",
+   "es": "Suecia",
+   "fr": "Suède",
+   "de": "Schweden",
+   "ja": "スウェーデン",
+   "ko": "스웨덴",
+   "it": "Svezia"
+  },
+  {
+   "pt": "Estocolmo",
+   "en": "Stockholm",
+   "es": "Estocolmo",
+   "fr": "Stockholm",
+   "de": "Stockholm",
+   "ja": "ストックホルム",
+   "ko": "스톡홀름",
+   "it": "Stoccolma"
+  }
+ ],
+ "no": [
+  {
+   "pt": "Noruega",
+   "en": "Norway",
+   "es": "Noruega",
+   "fr": "Norvège",
+   "de": "Norwegen",
+   "ja": "ノルウェー",
+   "ko": "노르웨이",
+   "it": "Norvegia"
+  },
+  {
+   "pt": "Oslo",
+   "en": "Oslo",
+   "es": "Oslo",
+   "fr": "Oslo",
+   "de": "Oslo",
+   "ja": "オスロ",
+   "ko": "오슬로",
+   "it": "Oslo"
+  }
+ ],
+ "cl": [
+  {
+   "pt": "Chile",
+   "en": "Chile",
+   "es": "Chile",
+   "fr": "Chili",
+   "de": "Chile",
+   "ja": "チリ",
+   "ko": "칠레",
+   "it": "Cile"
+  },
+  {
+   "pt": "Santiago",
+   "en": "Santiago",
+   "es": "Santiago",
+   "fr": "Santiago",
+   "de": "Santiago",
+   "ja": "サンティアゴ",
+   "ko": "산티아고",
+   "it": "Santiago del Cile"
+  }
+ ],
+ "cn": [
+  {
+   "pt": "China",
+   "en": "China",
+   "es": "China",
+   "fr": "Chine",
+   "de": "China",
+   "ja": "中国",
+   "ko": "중국",
+   "it": "Cina"
+  },
+  {
+   "pt": "Pequim",
+   "en": "Beijing",
+   "es": "Pekín",
+   "fr": "Pékin",
+   "de": "Peking",
+   "ja": "北京",
+   "ko": "베이징",
+   "it": "Pechino"
+  }
+ ],
+ "eg": [
+  {
+   "pt": "Egito",
+   "en": "Egypt",
+   "es": "Egipto",
+   "fr": "Égypte",
+   "de": "Ägypten",
+   "ja": "エジプト",
+   "ko": "이집트",
+   "it": "Egitto"
+  },
+  {
+   "pt": "Cairo",
+   "en": "Cairo",
+   "es": "El Cairo",
+   "fr": "Le Caire",
+   "de": "Kairo",
+   "ja": "カイロ",
+   "ko": "카이로",
+   "it": "Il Cairo"
+  }
+ ],
+ "ke": [
+  {
+   "pt": "Quênia",
+   "en": "Kenya",
+   "es": "Kenia",
+   "fr": "Kenya",
+   "de": "Kenia",
+   "ja": "ケニア",
+   "ko": "케냐",
+   "it": "Kenya"
+  },
+  {
+   "pt": "Nairóbi",
+   "en": "Nairobi",
+   "es": "Nairobi",
+   "fr": "Nairobi",
+   "de": "Nairobi",
+   "ja": "ナイロビ",
+   "ko": "나이로비",
+   "it": "Nairobi"
+  }
+ ],
+ "ng": [
+  {
+   "pt": "Nigéria",
+   "en": "Nigeria",
+   "es": "Nigeria",
+   "fr": "Nigeria",
+   "de": "Nigeria",
+   "ja": "ナイジェリア",
+   "ko": "나이지리아",
+   "it": "Nigeria"
+  },
+  {
+   "pt": "Abuja",
+   "en": "Abuja",
+   "es": "Abuya",
+   "fr": "Abuja",
+   "de": "Abuja",
+   "ja": "アブジャ",
+   "ko": "아부자",
+   "it": "Abuja"
+  }
+ ],
+ "gh": [
+  {
+   "pt": "Gana",
+   "en": "Ghana",
+   "es": "Ghana",
+   "fr": "Ghana",
+   "de": "Ghana",
+   "ja": "ガーナ",
+   "ko": "가나",
+   "it": "Ghana"
+  },
+  {
+   "pt": "Acra",
+   "en": "Accra",
+   "es": "Acra",
+   "fr": "Accra",
+   "de": "Accra",
+   "ja": "アクラ",
+   "ko": "아크라",
+   "it": "Accra"
+  }
+ ],
+ "pe": [
+  {
+   "pt": "Peru",
+   "en": "Peru",
+   "es": "Perú",
+   "fr": "Pérou",
+   "de": "Peru",
+   "ja": "ペルー",
+   "ko": "페루",
+   "it": "Perù"
+  },
+  {
+   "pt": "Lima",
+   "en": "Lima",
+   "es": "Lima",
+   "fr": "Lima",
+   "de": "Lima",
+   "ja": "リマ",
+   "ko": "리마",
+   "it": "Lima"
+  }
+ ]
+}

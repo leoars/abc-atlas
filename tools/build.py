@@ -1,0 +1,63 @@
+"""Build the static site. Only reviewed public assets are published."""
+from pathlib import Path
+import json
+from html import escape
+import os
+
+root = Path(__file__).resolve().parent.parent
+os.chdir(root)
+domain='https://abcatlas.app/'
+rows=[l.split('|') for l in Path('tools/text.txt').read_text().splitlines()]
+data=json.loads(Path('tools/demo.json').read_text())
+paths={r[0]:r[0].split('-')[0]+'/' for r in rows}
+paths['pt-BR']=''
+alternates=''.join(f'<link rel="alternate" hreflang="{c}" href="{domain}{path}">' for c,path in paths.items())
+store='https://apps.apple.com/app/id6834418517'
+for row in rows:
+    code,language,tag,title,lead,download,free,question,*rest=row
+    labels=rest[:6]
+    about,benefits,offer,support,privacy,game,*captions=rest[6:]
+    assert len(captions)==3
+    path=paths[code]
+    prefix='../' if path else './'
+    def relative(dest):
+        return prefix+dest+'index.html'
+    lang=code.split('-')[0]
+    countries={k:[name[lang],cap[lang]] for k,(name,cap) in data.items()}
+    params=json.dumps(dict(countries=countries,labels=labels),ensure_ascii=False).replace('<',r'\u003c')
+    options=''.join(f'<option value="{relative(paths[c])}" {"selected" if code==c else ""}>{name}</option>' for c,name,*_ in rows)
+    shots=''.join(f'<img loading="lazy" src="{prefix}assets/shots/{code}-{file}.jpg" alt="{caption}" width="1320" height="2868">' for file,caption in zip(['2_quiz','3_map','4_detail'],captions))
+    links=' '.join(f'<a hreflang="{c}" href="{relative(paths[c])}">{name}</a>' for c,name,*_ in rows)
+    cta=f'<a class="cta" href="{store}"><span aria-hidden="true">↗</span> {download}</a>'
+    html=f'''<!doctype html>
+<html lang="{code}">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ABC Atlas · {title}</title>
+<meta name="description" content="{escape(lead+' '+benefits)}">
+<meta name="apple-itunes-app" content="app-id=6834418517">
+<meta property="og:image" content="{domain}assets/shots/{code}-2_quiz.jpg">
+<link rel="canonical" href="{domain}{path}">{alternates}
+<link rel="icon" href="{prefix}assets/icon.png"><link rel="stylesheet" href="{prefix}assets/site.css">
+</head>
+<body>
+<header><a class="brand" href="{relative(path)}"><img src="{prefix}assets/icon.png" alt="" width="46" height="46">ABC Atlas</a>
+<nav><a href="{prefix}support.html">{support}</a><select id="language" aria-label="{language}">{options}</select></nav></header>
+<main>
+<section class="hero"><div class="intro"><div class="tag"><i></i>{tag}</div><h1>{title}</h1><p>{lead}</p>
+{cta}<small>{free}</small></div>
+<article aria-label="{game}">
+<div class="counter"><b id="step">1 / 5</b><b id="score"></b></div>
+<h2>{question}</h2>
+<div class="stage"><img id="flag" src="{prefix}assets/flags/br.png" alt="{game}"></div>
+<div id="options"></div><div role="status" id="answer"></div><button id="next" hidden></button>
+</article></section>
+<section class="show"><h2>{about}</h2><p>{benefits}</p><div class="shots">{shots}</div><p>{offer}</p>{cta}</section>
+</main>
+<footer><nav>{links}</nav><nav><a href="{prefix}support.html">{support}</a><a href="{prefix}privacy.html">{privacy}</a></nav></footer>
+<script id="data" type="application/json">{params}</script>
+<script src="{prefix}assets/quiz.js"></script></body></html>'''
+    Path(path).mkdir(exist_ok=True)
+    (Path(path)/'index.html').write_text(html)
+Path('robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+domain+'sitemap.xml\n')
+Path('sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{domain}{path}</loc></url>\n' for path in paths.values())+'</urlset>\n')
