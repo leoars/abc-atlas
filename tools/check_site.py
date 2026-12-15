@@ -5,6 +5,9 @@ import sys
 import tarfile
 import xml.etree.ElementTree as ET
 
+stores = ('https://apps.apple.com/app/id6834418517',
+          'https://play.google.com/store/apps/details?id=com.leonardosantos.abcatlas')
+
 with tarfile.open(sys.argv[1]) as archive:
     files = {p.name: archive.extractfile(p).read() if p.name.endswith(("index.html", "sitemap.xml", "privacy.html")) else None for p in archive if p.isfile()}
     urls = [n.text for n in ET.fromstring(files["sitemap.xml"]).findall('.//{*}loc')]
@@ -19,11 +22,14 @@ with tarfile.open(sys.argv[1]) as archive:
         page = files[path+"index.html"].decode()
         assert f'rel="canonical" href="{url}"' in page
         assert page.count('rel="alternate"') == 8
+        expected = 1 if 'atlas/' in path else 2
+        for store in stores:
+            assert page.count(f'href="{store}"') == expected, (url, store)
+        assert 'Android' in page, url
         if path.endswith('atlas/'):
             assert page.count('class="tiles"') == 5 and page.count('loading="lazy"') == 197
         for ref in re.findall(r'(?:src|href)="([^"]+)"', page):
-            if ref.startswith('https://apps.apple.com/'):
-                assert ref.endswith('id6834418517')
+            if ref in stores:
                 continue
             dest = urlsplit(urljoin(url,ref))
             assert dest.hostname == 'abcatlas.app'

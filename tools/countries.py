@@ -15,7 +15,7 @@ WORDS = {
     'ko': ('세계의 국기','국기','대륙','수도 보기','국기 비교'),
 }
 
-def build(domain, rows, paths, store):
+def build(domain, rows, paths, downloads):
     atlas = json.loads(Path('tools/atlas.json').read_text())
     assert len(atlas) == 197
     urls = []
@@ -77,6 +77,6 @@ def build(domain, rows, paths, store):
 <div><a class="tag" href="{base}atlas/#g{index}"><i></i>{region}</a>
 <h1>{name}</h1>{details}<a class="cta" href="{base}#quiz">{title} →</a></div></div>
 <section><h2>{compare}</h2><div class="tiles">{nearby}</div></section>
-<a class="cta" href="{store}">↗ {download}</a><small>{free}</small>''')
-        render('', directory, lead, f'<h1>{directory}</h1><nav class="regions">{"".join(jumps)}</nav>{"".join(sections)}')
+{downloads[code]}<small>{free}</small>''')
+        render('', directory, lead, f'<h1>{directory}</h1><nav class="regions">{"".join(jumps)}</nav>{"".join(sections)}{downloads[code]}<small>{free}</small>')
     return urls

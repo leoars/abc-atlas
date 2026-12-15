@@ -14,7 +14,15 @@ data=json.loads(Path('tools/demo.json').read_text())
 paths={r[0]:r[0].split('-')[0]+'/' for r in rows}
 paths['pt-BR']=''
 alternates=''.join(f'<link rel="alternate" hreflang="{c}" href="{domain}{path}">' for c,path in paths.items())
-store='https://apps.apple.com/app/id6834418517'
+apple_url='https://apps.apple.com/app/id6834418517'
+play_url='https://play.google.com/store/apps/details?id=com.leonardosantos.abcatlas'
+play_labels={
+    'pt-BR':'Baixar no Google Play', 'en-US':'Get it on Google Play',
+    'es-ES':'Descargar en Google Play', 'fr-FR':'Télécharger sur Google Play',
+    'de-DE':'Bei Google Play laden', 'it':'Scarica su Google Play',
+    'ja':'Google Play でダウンロード', 'ko':'Google Play에서 다운로드',
+}
+downloads={}
 for row in rows:
     code,language,tag,title,lead,download,free,question,*rest=row
     labels=rest[:6]
@@ -30,7 +38,12 @@ for row in rows:
     options=''.join(f'<option value="{relative(paths[c])}" {"selected" if code==c else ""}>{name}</option>' for c,name,*_ in rows)
     shots=''.join(f'<img loading="lazy" src="{prefix}assets/shots/{code}-{file}.jpg" alt="{caption}" width="1320" height="2868">' for file,caption in zip(['2_quiz','3_map','4_detail'],captions))
     links=' '.join(f'<a hreflang="{c}" href="{relative(paths[c])}">{name}</a>' for c,name,*_ in rows)
-    cta=f'<a class="cta" href="{store}"><span aria-hidden="true">↗</span> {download}</a>'
+    downloads[code]=cta=(
+        '<div class="stores">'
+        f'<a class="cta" href="{apple_url}"><span aria-hidden="true">↗</span> {download}</a>'
+        f'<a class="cta play" href="{play_url}"><span aria-hidden="true">↗</span> {play_labels[code]}</a>'
+        '</div>'
+    )
     html=f'''<!doctype html>
 <html lang="{code}">
 <head>
@@ -63,5 +76,5 @@ for row in rows:
     (Path(path)/'index.html').write_text(html)
 Path('robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+domain+'sitemap.xml\n')
 policy.build(domain,paths,rows)
-extra=atlas_pages.build(domain,rows,paths,store)
+extra=atlas_pages.build(domain,rows,paths,downloads)
 Path('sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{domain}{path}</loc></url>\n' for path in list(paths.values())+extra)+'</urlset>\n')
