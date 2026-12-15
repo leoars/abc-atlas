@@ -47,7 +47,7 @@ def build(domain, rows, paths, downloads):
 <meta property="og:image" content="{domain}assets/{preview}">
 <link rel="canonical" href="{domain}{path}">{alternates}
 <link rel="icon" href="/assets/icon.png"><link rel="stylesheet" href="/assets/site.css"></head>
-<body>
+<body data-mode="atlas"><script defer src="/assets/metrics.js"></script>
 <header><a class="brand" href="{base}"><img src="/assets/icon.png" width="46" height="46" alt="">ABC Atlas</a><a class="back" href="{base}atlas/">{directory}</a></header>
 <main><div class="atlas">{content}</div></main>
 <footer><nav>{languages}</nav><nav><a href="/support.html">{rest[9]}</a><a href="{base}privacy.html">{rest[10]}</a></nav></footer>

@@ -11,7 +11,7 @@ stores = ('https://apps.apple.com/app/id6834418517',
 with tarfile.open(sys.argv[1]) as archive:
     files = {p.name: archive.extractfile(p).read() if p.name.endswith(("index.html", "sitemap.xml", "privacy.html")) else None for p in archive if p.isfile()}
     urls = [n.text for n in ET.fromstring(files["sitemap.xml"]).findall('.//{*}loc')]
-    assert len(urls) == len(set(urls)) == 8*(197+2)
+    assert len(urls) == len(set(urls)) == 8*(197+3)
     for prefix in ('','en/','es/','fr/','de/','it/','ja/','ko/'):
         policy = files[prefix+'privacy.html'].decode()
         assert policy.count('rel="alternate"') == 8

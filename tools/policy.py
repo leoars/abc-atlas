@@ -2,7 +2,7 @@
 from pathlib import Path
 from html import escape
 
-def build(domain, paths, rows):
+def build(domain, paths, rows, words):
     for code, language, *fields in rows:
         lang = code.split('-')[0]
         lines = Path('tools/privacy', lang+'.txt').read_text().splitlines()
@@ -23,6 +23,7 @@ def build(domain, paths, rows):
 <nav>{menu}</nav>
 <section>
 {body}
+<p>{escape(words[lang][-1])}</p>
 <p>Leonardo Santos · <a href="mailto:contato@smartlabs.com.br">contato@smartlabs.com.br</a></p>
 <p><a href="https://www.apple.com/legal/privacy/">Apple</a> · <a href="https://policies.google.com/privacy?hl={lang}">Google</a></p>
 </section></main></body></html>
