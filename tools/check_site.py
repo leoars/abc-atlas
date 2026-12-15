@@ -23,6 +23,9 @@ with tarfile.open(sys.argv[1]) as archive:
         assert f'rel="canonical" href="{url}"' in page
         assert page.count('rel="alternate"') == 8
         expected = 1 if 'atlas/' in path else 2
+        lang = page.split('<html lang="')[1].split('"')[0].split('-')[0]
+        for ext in ('svg','png'):
+            assert page.count(f'src="/assets/stores/{lang}.{ext}" alt="') == expected, url
         for store in stores:
             assert page.count(f'href="{store}"') == expected, (url, store)
         assert 'Android' in page, url

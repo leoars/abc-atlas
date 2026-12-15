@@ -17,8 +17,6 @@ i{width:22px;height:19px;border-left:3px solid;background:#e64e5a;clip-path:poly
 h1,h2{font-weight:900;line-height:1.02;text-wrap:balance;margin:0;letter-spacing:-.045em}
 h1{font-size:clamp(50px,6.3vw,84px);margin:22px 0 14px;overflow-wrap:anywhere}
 p{font-size:clamp(18px,1.7vw,22px);max-width:42ch}
-.cta{font-size:18px;font-weight:800;display:inline-flex;padding:14px 22px;border-radius:17px;background:var(--blue);color:white;box-shadow:0 5px var(--ink);border:2px solid var(--ink);text-decoration:none;margin:10px 0}
-.cta span{font-size:22px}
 small{display:block;font-weight:600;margin-top:8px}
 article{position:relative;background:#fffdf6;border:2.5px solid;border-radius:30px;box-shadow:6px 8px var(--ink);padding:26px 30px;text-align:center}
 article:before{content:"";position:absolute;width:110px;height:32px;top:-17px;left:calc(50% - 55px);background:#ffce55d9;transform:rotate(-5deg);border-inline:2px dotted #fff7cc}
@@ -59,12 +57,14 @@ summary{cursor:pointer}
 details strong{font-size:1.6rem}
 .back{text-align:right;font-weight:750}
 @media(max-width:750px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.study{display:flex;flex-direction:column;gap:36px;align-items:start;margin:10px 0}.tiles img{height:60px}.back{max-width:40%;font-size:14px}.study article{margin:auto}.tiles a{font-size:15px}.regions{gap:10px;font-size:14px}}
-.stores{display:flex;flex-wrap:wrap;gap:14px;margin:18px 0 14px}
-.stores .cta{font-size:16px;gap:8px;padding:12px 15px;margin:0;justify-content:center;text-align:center}
-.stores .play{background:#08634c}
+.stores{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;margin:14px 0;--badge:clamp(40px,4vw,48px)}
+.stores .cta{display:inline-flex;align-items:center;min-height:calc(var(--badge)*1.5);max-width:100%}
+.stores img{display:block;height:var(--badge);width:auto;max-width:100%;object-fit:contain}
+.stores .play img{height:calc(var(--badge)*1.305)}
+:lang(en).play img{height:calc(var(--badge)*1.49)}
+.stores .cta:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+@media(max-width:780px){.stores{justify-content:center}}
 .show .stores{justify-content:center}
-.intro .stores .cta{flex:1 1 190px}
-@media(max-width:560px){.stores .cta,.intro .stores .cta{flex-basis:100%}}
 .challenge{display:block;margin:24px auto 0;color:var(--blue);font-weight:800}
 #quiz{scroll-margin-top:32px}
 #total{font-size:36px}

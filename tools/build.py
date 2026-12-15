@@ -51,8 +51,8 @@ for suffix in ('','daily/'):
     links=' '.join(f'<a hreflang="{c}" href="{relative(paths[c])}">{name}</a>' for c,name,*_ in rows)
     downloads[code]=cta=(
         '<div class="stores">'
-        f'<a class="cta" href="{apple_url}"><span aria-hidden="true">↗</span> {download}</a>'
-        f'<a class="cta play" href="{play_url}"><span aria-hidden="true">↗</span> {play_labels[code]}</a>'
+        f'<a class="cta" href="{apple_url}"><img src="/assets/stores/{lang}.svg" alt="{escape(download)}"></a>'
+        f'<a class="cta play" href="{play_url}"><img src="/assets/stores/{lang}.png" alt="{escape(play_labels[code])}"></a>'
         '</div>'
     )
     html=f'''<!doctype html>
