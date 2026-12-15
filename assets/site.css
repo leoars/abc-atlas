@@ -41,3 +41,21 @@ button.wrong{background:#ffb4ad}
 .shots img{width:31.66%;height:auto;border-radius:22px;border:2px solid;box-shadow:3px 5px}
 footer,footer nav{flex-wrap:wrap;font-size:14px}
 @media(max-width:780px){.hero{display:flex;flex-direction:column;gap:48px;padding-block:40px}.intro,article{width:min(100%,500px)}.brand{font-size:21px}.brand img{width:37px;height:37px}header nav>a{display:none}header nav{font-size:14px}article{padding:22px 18px}.show{padding:45px 5%}.shots{overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding-bottom:14px}.shots img{width:71%;scroll-snap-align:center}.cta{font-size:16px;padding:12px 15px}footer nav{gap:10px}h1{font-size:clamp(43px,11vw,60px)}}
+.directory{display:block;width:fit-content;font-weight:800;margin-top:1.4rem}
+.atlas{max-width:1160px;margin:auto;padding:36px 5% 64px}
+.atlas section{padding:40px 0 18px}
+.atlas h2{font-size:clamp(28px,4vw,44px);margin-bottom:24px}
+.regions{flex-wrap:wrap;font-weight:750}
+.regions a,.tiles a,details{background:#fffdf6;padding:12px 16px;border:2px solid;border-radius:16px;box-shadow:2px 3px;text-decoration:none}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-bottom:20px}
+.tiles a{display:grid;justify-items:center;align-content:start;text-align:center;font-weight:750;overflow-wrap:anywhere;gap:12px;padding:22px 10px}
+.tiles img{width:100%;height:86px;object-fit:contain;filter:drop-shadow(0 1px 2px #142e4b44)}
+.tiles a:hover,.regions a:hover,details[open]{background:#fff0b6}
+.study{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%;margin:36px 0}
+.country{width:100%;height:clamp(160px,23vw,325px);object-fit:contain;filter:drop-shadow(0 1px 3px #142e4b33)}
+.study h1{font-size:clamp(36px,5vw,68px);hyphens:auto}
+details{margin:22px 0;width:fit-content;font-weight:750}
+summary{cursor:pointer}
+details strong{font-size:1.6rem}
+.back{text-align:right;font-weight:750}
+@media(max-width:750px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.study{display:flex;flex-direction:column;gap:36px;align-items:start;margin:10px 0}.tiles img{height:60px}.back{max-width:40%;font-size:14px}.study article{margin:auto}.tiles a{font-size:15px}.regions{gap:10px;font-size:14px}}

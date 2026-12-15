@@ -3,6 +3,7 @@ from pathlib import Path
 import json
 from html import escape
 import os
+import countries as atlas_pages
 
 root = Path(__file__).resolve().parent.parent
 os.chdir(root)
@@ -45,8 +46,8 @@ for row in rows:
 <nav><a href="{prefix}support.html">{support}</a><select id="language" aria-label="{language}">{options}</select></nav></header>
 <main>
 <section class="hero"><div class="intro"><div class="tag"><i></i>{tag}</div><h1>{title}</h1><p>{lead}</p>
-{cta}<small>{free}</small></div>
-<article aria-label="{game}">
+{cta}<small>{free}</small><a class="directory" href="/{path}atlas/">{atlas_pages.WORDS[lang][0]} →</a></div>
+<article id="quiz" aria-label="{game}">
 <div class="counter"><b id="step">1 / 5</b><b id="score"></b></div>
 <h2>{question}</h2>
 <div class="stage"><img id="flag" src="{prefix}assets/flags/br.png" alt="{game}"></div>
@@ -60,4 +61,5 @@ for row in rows:
     Path(path).mkdir(exist_ok=True)
     (Path(path)/'index.html').write_text(html)
 Path('robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+domain+'sitemap.xml\n')
-Path('sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{domain}{path}</loc></url>\n' for path in paths.values())+'</urlset>\n')
+extra=atlas_pages.build(domain,rows,paths,store)
+Path('sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{domain}{path}</loc></url>\n' for path in list(paths.values())+extra)+'</urlset>\n')

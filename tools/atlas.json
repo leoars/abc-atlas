@@ -1,0 +1,6288 @@
+{
+ "af": [
+  {
+   "pt": "Afeganistão",
+   "en": "Afghanistan",
+   "es": "Afganistán",
+   "fr": "Afghanistan",
+   "de": "Afghanistan",
+   "ja": "アフガニスタン",
+   "ko": "아프가니스탄",
+   "it": "Afghanistan"
+  },
+  {
+   "pt": "Cabul",
+   "en": "Kabul",
+   "es": "Kabul",
+   "fr": "Kaboul",
+   "de": "Kabul",
+   "ja": "カブール",
+   "ko": "카불",
+   "it": "Kabul"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "al": [
+  {
+   "pt": "Albânia",
+   "en": "Albania",
+   "es": "Albania",
+   "fr": "Albanie",
+   "de": "Albanien",
+   "ja": "アルバニア",
+   "ko": "알바니아",
+   "it": "Albania"
+  },
+  {
+   "pt": "Tirana",
+   "en": "Tirana",
+   "es": "Tirana",
+   "fr": "Tirana",
+   "de": "Tirana",
+   "ja": "ティラナ",
+   "ko": "티라나",
+   "it": "Tirana"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "dz": [
+  {
+   "pt": "Argélia",
+   "en": "Algeria",
+   "es": "Argelia",
+   "fr": "Algérie",
+   "de": "Algerien",
+   "ja": "アルジェリア",
+   "ko": "알제리",
+   "it": "Algeria"
+  },
+  {
+   "pt": "Argel",
+   "en": "Algiers",
+   "es": "Argel",
+   "fr": "Alger",
+   "de": "Algier",
+   "ja": "アルジェ",
+   "ko": "알제",
+   "it": "Algeri"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "ad": [
+  {
+   "pt": "Andorra",
+   "en": "Andorra",
+   "es": "Andorra",
+   "fr": "Andorre",
+   "de": "Andorra",
+   "ja": "アンドラ",
+   "ko": "안도라",
+   "it": "Andorra"
+  },
+  {
+   "pt": "Andorra-a-Velha",
+   "en": "Andorra la Vella",
+   "es": "Andorra la Vieja",
+   "fr": "Andorre-la-Vieille",
+   "de": "Andorra la Vella",
+   "ja": "アンドラ・ラ・ベリャ",
+   "ko": "안도라라베야",
+   "it": "Andorra la Vella"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "ao": [
+  {
+   "pt": "Angola",
+   "en": "Angola",
+   "es": "Angola",
+   "fr": "Angola",
+   "de": "Angola",
+   "ja": "アンゴラ",
+   "ko": "앙골라",
+   "it": "Angola"
+  },
+  {
+   "pt": "Luanda",
+   "en": "Luanda",
+   "es": "Luanda",
+   "fr": "Luanda",
+   "de": "Luanda",
+   "ja": "ルアンダ",
+   "ko": "루안다",
+   "it": "Luanda"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "ag": [
+  {
+   "pt": "Antígua e Barbuda",
+   "en": "Antigua and Barbuda",
+   "es": "Antigua y Barbuda",
+   "fr": "Antigua-et-Barbuda",
+   "de": "Antigua und Barbuda",
+   "ja": "アンティグア・バーブーダ",
+   "ko": "앤티가 바부다",
+   "it": "Antigua e Barbuda"
+  },
+  {
+   "pt": "Saint John's",
+   "en": "Saint John's",
+   "es": "Saint John",
+   "fr": "Saint John's",
+   "de": "Saint John's",
+   "ja": "セントジョンズ",
+   "ko": "세인트존스",
+   "it": "Saint John's"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "ar": [
+  {
+   "pt": "Argentina",
+   "en": "Argentina",
+   "es": "Argentina",
+   "fr": "Argentine",
+   "de": "Argentinien",
+   "ja": "アルゼンチン",
+   "ko": "아르헨티나",
+   "it": "Argentina"
+  },
+  {
+   "pt": "Buenos Aires",
+   "en": "Buenos Aires",
+   "es": "Buenos Aires",
+   "fr": "Buenos Aires",
+   "de": "Buenos Aires",
+   "ja": "ブエノスアイレス",
+   "ko": "부에노스아이레스",
+   "it": "Buenos Aires"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "am": [
+  {
+   "pt": "Armênia",
+   "en": "Armenia",
+   "es": "Armenia",
+   "fr": "Arménie",
+   "de": "Armenien",
+   "ja": "アルメニア",
+   "ko": "아르메니아",
+   "it": "Armenia"
+  },
+  {
+   "pt": "Erevan",
+   "en": "Yerevan",
+   "es": "Ereván",
+   "fr": "Erevan",
+   "de": "Eriwan",
+   "ja": "エレバン",
+   "ko": "예레반",
+   "it": "Erevan"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "au": [
+  {
+   "pt": "Austrália",
+   "en": "Australia",
+   "es": "Australia",
+   "fr": "Australie",
+   "de": "Australien",
+   "ja": "オーストラリア",
+   "ko": "오스트레일리아",
+   "it": "Australia"
+  },
+  {
+   "pt": "Camberra",
+   "en": "Canberra",
+   "es": "Canberra",
+   "fr": "Canberra",
+   "de": "Canberra",
+   "ja": "キャンベラ",
+   "ko": "캔버라",
+   "it": "Canberra"
+  },
+  {
+   "pt": "Oceania",
+   "en": "Oceania",
+   "es": "Oceanía",
+   "fr": "Océanie",
+   "de": "Ozeanien",
+   "ja": "オセアニア",
+   "ko": "오세아니아",
+   "it": "Oceania"
+  }
+ ],
+ "at": [
+  {
+   "pt": "Áustria",
+   "en": "Austria",
+   "es": "Austria",
+   "fr": "Autriche",
+   "de": "Österreich",
+   "ja": "オーストリア",
+   "ko": "오스트리아",
+   "it": "Austria"
+  },
+  {
+   "pt": "Viena",
+   "en": "Vienna",
+   "es": "Viena",
+   "fr": "Vienne",
+   "de": "Wien",
+   "ja": "ウィーン",
+   "ko": "빈",
+   "it": "Vienna"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "az": [
+  {
+   "pt": "Azerbaijão",
+   "en": "Azerbaijan",
+   "es": "Azerbaiyán",
+   "fr": "Azerbaïdjan",
+   "de": "Aserbaidschan",
+   "ja": "アゼルバイジャン",
+   "ko": "아제르바이잔",
+   "it": "Azerbaigian"
+  },
+  {
+   "pt": "Baku",
+   "en": "Baku",
+   "es": "Bakú",
+   "fr": "Bakou",
+   "de": "Baku",
+   "ja": "バクー",
+   "ko": "바쿠",
+   "it": "Baku"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "bs": [
+  {
+   "pt": "Bahamas",
+   "en": "Bahamas",
+   "es": "Bahamas",
+   "fr": "Bahamas",
+   "de": "Bahamas",
+   "ja": "バハマ",
+   "ko": "바하마",
+   "it": "Bahamas"
+  },
+  {
+   "pt": "Nassau",
+   "en": "Nassau",
+   "es": "Nasáu",
+   "fr": "Nassau",
+   "de": "Nassau",
+   "ja": "ナッソー",
+   "ko": "나소",
+   "it": "Nassau"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "bh": [
+  {
+   "pt": "Bahrein",
+   "en": "Bahrain",
+   "es": "Baréin",
+   "fr": "Bahreïn",
+   "de": "Bahrain",
+   "ja": "バーレーン",
+   "ko": "바레인",
+   "it": "Bahrein"
+  },
+  {
+   "pt": "Manama",
+   "en": "Manama",
+   "es": "Manama",
+   "fr": "Manama",
+   "de": "Manama",
+   "ja": "マナーマ",
+   "ko": "마나마",
+   "it": "Manama"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "bd": [
+  {
+   "pt": "Bangladesh",
+   "en": "Bangladesh",
+   "es": "Bangladés",
+   "fr": "Bangladesh",
+   "de": "Bangladesch",
+   "ja": "バングラデシュ",
+   "ko": "방글라데시",
+   "it": "Bangladesh"
+  },
+  {
+   "pt": "Daca",
+   "en": "Dhaka",
+   "es": "Daca",
+   "fr": "Dacca",
+   "de": "Dhaka",
+   "ja": "ダッカ",
+   "ko": "다카",
+   "it": "Dacca"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "bb": [
+  {
+   "pt": "Barbados",
+   "en": "Barbados",
+   "es": "Barbados",
+   "fr": "Barbade",
+   "de": "Barbados",
+   "ja": "バルバドス",
+   "ko": "바베이도스",
+   "it": "Barbados"
+  },
+  {
+   "pt": "Bridgetown",
+   "en": "Bridgetown",
+   "es": "Bridgetown",
+   "fr": "Bridgetown",
+   "de": "Bridgetown",
+   "ja": "ブリッジタウン",
+   "ko": "브리지타운",
+   "it": "Bridgetown"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "by": [
+  {
+   "pt": "Bielorrússia",
+   "en": "Belarus",
+   "es": "Bielorrusia",
+   "fr": "Biélorussie",
+   "de": "Belarus",
+   "ja": "ベラルーシ",
+   "ko": "벨라루스",
+   "it": "Bielorussia"
+  },
+  {
+   "pt": "Minsk",
+   "en": "Minsk",
+   "es": "Minsk",
+   "fr": "Minsk",
+   "de": "Minsk",
+   "ja": "ミンスク",
+   "ko": "민스크",
+   "it": "Minsk"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "be": [
+  {
+   "pt": "Bélgica",
+   "en": "Belgium",
+   "es": "Bélgica",
+   "fr": "Belgique",
+   "de": "Belgien",
+   "ja": "ベルギー",
+   "ko": "벨기에",
+   "it": "Belgio"
+  },
+  {
+   "pt": "Bruxelas",
+   "en": "Brussels",
+   "es": "Bruselas",
+   "fr": "Bruxelles",
+   "de": "Brüssel",
+   "ja": "ブリュッセル",
+   "ko": "브뤼셀",
+   "it": "Bruxelles"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "bz": [
+  {
+   "pt": "Belize",
+   "en": "Belize",
+   "es": "Belice",
+   "fr": "Belize",
+   "de": "Belize",
+   "ja": "ベリーズ",
+   "ko": "벨리즈",
+   "it": "Belize"
+  },
+  {
+   "pt": "Belmopan",
+   "en": "Belmopan",
+   "es": "Belmopán",
+   "fr": "Belmopan",
+   "de": "Belmopan",
+   "ja": "ベルモパン",
+   "ko": "벨모판",
+   "it": "Belmopan"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "bj": [
+  {
+   "pt": "Benin",
+   "en": "Benin",
+   "es": "Benín",
+   "fr": "Bénin",
+   "de": "Benin",
+   "ja": "ベナン",
+   "ko": "베냉",
+   "it": "Benin"
+  },
+  {
+   "pt": "Porto-Novo",
+   "en": "Porto-Novo",
+   "es": "Porto Novo",
+   "fr": "Porto-Novo",
+   "de": "Porto-Novo",
+   "ja": "ポルトノボ",
+   "ko": "포르토노보",
+   "it": "Porto-Novo"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "bt": [
+  {
+   "pt": "Butão",
+   "en": "Bhutan",
+   "es": "Bután",
+   "fr": "Bhoutan",
+   "de": "Bhutan",
+   "ja": "ブータン",
+   "ko": "부탄",
+   "it": "Bhutan"
+  },
+  {
+   "pt": "Timbu",
+   "en": "Thimphu",
+   "es": "Timbu",
+   "fr": "Thimphou",
+   "de": "Thimphu",
+   "ja": "ティンプー",
+   "ko": "팀부",
+   "it": "Thimphu"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "bo": [
+  {
+   "pt": "Bolívia",
+   "en": "Bolivia",
+   "es": "Bolivia",
+   "fr": "Bolivie",
+   "de": "Bolivien",
+   "ja": "ボリビア",
+   "ko": "볼리비아",
+   "it": "Bolivia"
+  },
+  {
+   "pt": "Sucre",
+   "en": "Sucre",
+   "es": "Sucre",
+   "fr": "Sucre",
+   "de": "Sucre",
+   "ja": "スクレ",
+   "ko": "수크레",
+   "it": "Sucre"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "ba": [
+  {
+   "pt": "Bósnia e Herzegovina",
+   "en": "Bosnia and Herzegovina",
+   "es": "Bosnia y Herzegovina",
+   "fr": "Bosnie-Herzégovine",
+   "de": "Bosnien und Herzegowina",
+   "ja": "ボスニア・ヘルツェゴビナ",
+   "ko": "보스니아 헤르체고비나",
+   "it": "Bosnia ed Erzegovina"
+  },
+  {
+   "pt": "Sarajevo",
+   "en": "Sarajevo",
+   "es": "Sarajevo",
+   "fr": "Sarajevo",
+   "de": "Sarajevo",
+   "ja": "サラエボ",
+   "ko": "사라예보",
+   "it": "Sarajevo"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "bw": [
+  {
+   "pt": "Botsuana",
+   "en": "Botswana",
+   "es": "Botsuana",
+   "fr": "Botswana",
+   "de": "Botsuana",
+   "ja": "ボツワナ",
+   "ko": "보츠와나",
+   "it": "Botswana"
+  },
+  {
+   "pt": "Gaborone",
+   "en": "Gaborone",
+   "es": "Gaborone",
+   "fr": "Gaborone",
+   "de": "Gaborone",
+   "ja": "ハボローネ",
+   "ko": "가보로네",
+   "it": "Gaborone"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "br": [
+  {
+   "pt": "Brasil",
+   "en": "Brazil",
+   "es": "Brasil",
+   "fr": "Brésil",
+   "de": "Brasilien",
+   "ja": "ブラジル",
+   "ko": "브라질",
+   "it": "Brasile"
+  },
+  {
+   "pt": "Brasília",
+   "en": "Brasília",
+   "es": "Brasilia",
+   "fr": "Brasilia",
+   "de": "Brasília",
+   "ja": "ブラジリア",
+   "ko": "브라질리아",
+   "it": "Brasilia"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "bn": [
+  {
+   "pt": "Brunei",
+   "en": "Brunei",
+   "es": "Brunéi",
+   "fr": "Brunei",
+   "de": "Brunei",
+   "ja": "ブルネイ",
+   "ko": "브루나이",
+   "it": "Brunei"
+  },
+  {
+   "pt": "Bandar Seri Begawan",
+   "en": "Bandar Seri Begawan",
+   "es": "Bandar Seri Begawan",
+   "fr": "Bandar Seri Begawan",
+   "de": "Bandar Seri Begawan",
+   "ja": "バンダルスリブガワン",
+   "ko": "반다르스리브가완",
+   "it": "Bandar Seri Begawan"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "bg": [
+  {
+   "pt": "Bulgária",
+   "en": "Bulgaria",
+   "es": "Bulgaria",
+   "fr": "Bulgarie",
+   "de": "Bulgarien",
+   "ja": "ブルガリア",
+   "ko": "불가리아",
+   "it": "Bulgaria"
+  },
+  {
+   "pt": "Sófia",
+   "en": "Sofia",
+   "es": "Sofía",
+   "fr": "Sofia",
+   "de": "Sofia",
+   "ja": "ソフィア",
+   "ko": "소피아",
+   "it": "Sofia"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "bf": [
+  {
+   "pt": "Burkina Faso",
+   "en": "Burkina Faso",
+   "es": "Burkina Faso",
+   "fr": "Burkina Faso",
+   "de": "Burkina Faso",
+   "ja": "ブルキナファソ",
+   "ko": "부르키나파소",
+   "it": "Burkina Faso"
+  },
+  {
+   "pt": "Uagadugu",
+   "en": "Ouagadougou",
+   "es": "Uagadugú",
+   "fr": "Ouagadougou",
+   "de": "Ouagadougou",
+   "ja": "ワガドゥグー",
+   "ko": "와가두구",
+   "it": "Ouagadougou"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "bi": [
+  {
+   "pt": "Burundi",
+   "en": "Burundi",
+   "es": "Burundi",
+   "fr": "Burundi",
+   "de": "Burundi",
+   "ja": "ブルンジ",
+   "ko": "부룬디",
+   "it": "Burundi"
+  },
+  {
+   "pt": "Gitega",
+   "en": "Gitega",
+   "es": "Gitega",
+   "fr": "Gitega",
+   "de": "Gitega",
+   "ja": "ギテガ",
+   "ko": "기테가",
+   "it": "Gitega"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "kh": [
+  {
+   "pt": "Camboja",
+   "en": "Cambodia",
+   "es": "Camboya",
+   "fr": "Cambodge",
+   "de": "Kambodscha",
+   "ja": "カンボジア",
+   "ko": "캄보디아",
+   "it": "Cambogia"
+  },
+  {
+   "pt": "Phnom Penh",
+   "en": "Phnom Penh",
+   "es": "Nom Pen",
+   "fr": "Phnom Penh",
+   "de": "Phnom Penh",
+   "ja": "プノンペン",
+   "ko": "프놈펜",
+   "it": "Phnom Penh"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "cm": [
+  {
+   "pt": "Camarões",
+   "en": "Cameroon",
+   "es": "Camerún",
+   "fr": "Cameroun",
+   "de": "Kamerun",
+   "ja": "カメルーン",
+   "ko": "카메룬",
+   "it": "Camerun"
+  },
+  {
+   "pt": "Iaundê",
+   "en": "Yaoundé",
+   "es": "Yaundé",
+   "fr": "Yaoundé",
+   "de": "Jaunde",
+   "ja": "ヤウンデ",
+   "ko": "야운데",
+   "it": "Yaoundé"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "ca": [
+  {
+   "pt": "Canadá",
+   "en": "Canada",
+   "es": "Canadá",
+   "fr": "Canada",
+   "de": "Kanada",
+   "ja": "カナダ",
+   "ko": "캐나다",
+   "it": "Canada"
+  },
+  {
+   "pt": "Ottawa",
+   "en": "Ottawa",
+   "es": "Ottawa",
+   "fr": "Ottawa",
+   "de": "Ottawa",
+   "ja": "オタワ",
+   "ko": "오타와",
+   "it": "Ottawa"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "cv": [
+  {
+   "pt": "Cabo Verde",
+   "en": "Cape Verde",
+   "es": "Cabo Verde",
+   "fr": "Cap-Vert",
+   "de": "Kap Verde",
+   "ja": "カーボベルデ",
+   "ko": "카보베르데",
+   "it": "Capo Verde"
+  },
+  {
+   "pt": "Praia",
+   "en": "Praia",
+   "es": "Praia",
+   "fr": "Praia",
+   "de": "Praia",
+   "ja": "プライア",
+   "ko": "프라이아",
+   "it": "Praia"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "cf": [
+  {
+   "pt": "República Centro-Africana",
+   "en": "Central African Republic",
+   "es": "República Centroafricana",
+   "fr": "République centrafricaine",
+   "de": "Zentralafrikanische Republik",
+   "ja": "中央アフリカ共和国",
+   "ko": "중앙아프리카 공화국",
+   "it": "Repubblica Centrafricana"
+  },
+  {
+   "pt": "Bangui",
+   "en": "Bangui",
+   "es": "Bangui",
+   "fr": "Bangui",
+   "de": "Bangui",
+   "ja": "バンギ",
+   "ko": "방기",
+   "it": "Bangui"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "td": [
+  {
+   "pt": "Chade",
+   "en": "Chad",
+   "es": "Chad",
+   "fr": "Tchad",
+   "de": "Tschad",
+   "ja": "チャド",
+   "ko": "차드",
+   "it": "Ciad"
+  },
+  {
+   "pt": "N'Djamena",
+   "en": "N'Djamena",
+   "es": "Yamena",
+   "fr": "N'Djamena",
+   "de": "N'Djamena",
+   "ja": "ンジャメナ",
+   "ko": "은자메나",
+   "it": "N'Djamena"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "cl": [
+  {
+   "pt": "Chile",
+   "en": "Chile",
+   "es": "Chile",
+   "fr": "Chili",
+   "de": "Chile",
+   "ja": "チリ",
+   "ko": "칠레",
+   "it": "Cile"
+  },
+  {
+   "pt": "Santiago",
+   "en": "Santiago",
+   "es": "Santiago",
+   "fr": "Santiago",
+   "de": "Santiago",
+   "ja": "サンティアゴ",
+   "ko": "산티아고",
+   "it": "Santiago del Cile"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "cn": [
+  {
+   "pt": "China",
+   "en": "China",
+   "es": "China",
+   "fr": "Chine",
+   "de": "China",
+   "ja": "中国",
+   "ko": "중국",
+   "it": "Cina"
+  },
+  {
+   "pt": "Pequim",
+   "en": "Beijing",
+   "es": "Pekín",
+   "fr": "Pékin",
+   "de": "Peking",
+   "ja": "北京",
+   "ko": "베이징",
+   "it": "Pechino"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "co": [
+  {
+   "pt": "Colômbia",
+   "en": "Colombia",
+   "es": "Colombia",
+   "fr": "Colombie",
+   "de": "Kolumbien",
+   "ja": "コロンビア",
+   "ko": "콜롬비아",
+   "it": "Colombia"
+  },
+  {
+   "pt": "Bogotá",
+   "en": "Bogotá",
+   "es": "Bogotá",
+   "fr": "Bogota",
+   "de": "Bogotá",
+   "ja": "ボゴタ",
+   "ko": "보고타",
+   "it": "Bogotà"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "km": [
+  {
+   "pt": "Comores",
+   "en": "Comoros",
+   "es": "Comoras",
+   "fr": "Comores",
+   "de": "Komoren",
+   "ja": "コモロ",
+   "ko": "코모로",
+   "it": "Comore"
+  },
+  {
+   "pt": "Moroni",
+   "en": "Moroni",
+   "es": "Moroni",
+   "fr": "Moroni",
+   "de": "Moroni",
+   "ja": "モロニ",
+   "ko": "모로니",
+   "it": "Moroni"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "cg": [
+  {
+   "pt": "Congo",
+   "en": "Congo",
+   "es": "Congo",
+   "fr": "Congo",
+   "de": "Kongo",
+   "ja": "コンゴ共和国",
+   "ko": "콩고",
+   "it": "Congo"
+  },
+  {
+   "pt": "Brazavile",
+   "en": "Brazzaville",
+   "es": "Brazzaville",
+   "fr": "Brazzaville",
+   "de": "Brazzaville",
+   "ja": "ブラザビル",
+   "ko": "브라자빌",
+   "it": "Brazzaville"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "cr": [
+  {
+   "pt": "Costa Rica",
+   "en": "Costa Rica",
+   "es": "Costa Rica",
+   "fr": "Costa Rica",
+   "de": "Costa Rica",
+   "ja": "コスタリカ",
+   "ko": "코스타리카",
+   "it": "Costa Rica"
+  },
+  {
+   "pt": "San José",
+   "en": "San José",
+   "es": "San José",
+   "fr": "San José",
+   "de": "San José",
+   "ja": "サンホセ",
+   "ko": "산호세",
+   "it": "San José"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "hr": [
+  {
+   "pt": "Croácia",
+   "en": "Croatia",
+   "es": "Croacia",
+   "fr": "Croatie",
+   "de": "Kroatien",
+   "ja": "クロアチア",
+   "ko": "크로아티아",
+   "it": "Croazia"
+  },
+  {
+   "pt": "Zagreb",
+   "en": "Zagreb",
+   "es": "Zagreb",
+   "fr": "Zagreb",
+   "de": "Zagreb",
+   "ja": "ザグレブ",
+   "ko": "자그레브",
+   "it": "Zagabria"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "cu": [
+  {
+   "pt": "Cuba",
+   "en": "Cuba",
+   "es": "Cuba",
+   "fr": "Cuba",
+   "de": "Kuba",
+   "ja": "キューバ",
+   "ko": "쿠바",
+   "it": "Cuba"
+  },
+  {
+   "pt": "Havana",
+   "en": "Havana",
+   "es": "La Habana",
+   "fr": "La Havane",
+   "de": "Havanna",
+   "ja": "ハバナ",
+   "ko": "아바나",
+   "it": "L'Avana"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "cy": [
+  {
+   "pt": "Chipre",
+   "en": "Cyprus",
+   "es": "Chipre",
+   "fr": "Chypre",
+   "de": "Zypern",
+   "ja": "キプロス",
+   "ko": "키프로스",
+   "it": "Cipro"
+  },
+  {
+   "pt": "Nicósia",
+   "en": "Nicosia",
+   "es": "Nicosia",
+   "fr": "Nicosie",
+   "de": "Nikosia",
+   "ja": "ニコシア",
+   "ko": "니코시아",
+   "it": "Nicosia"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "cz": [
+  {
+   "pt": "Tchéquia",
+   "en": "Czechia",
+   "es": "Chequia",
+   "fr": "Tchéquie",
+   "de": "Tschechien",
+   "ja": "チェコ",
+   "ko": "체코",
+   "it": "Cechia"
+  },
+  {
+   "pt": "Praga",
+   "en": "Prague",
+   "es": "Praga",
+   "fr": "Prague",
+   "de": "Prag",
+   "ja": "プラハ",
+   "ko": "프라하",
+   "it": "Praga"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "cd": [
+  {
+   "pt": "República Democrática do Congo",
+   "en": "DR Congo",
+   "es": "República Democrática del Congo",
+   "fr": "République démocratique du Congo",
+   "de": "Demokratische Republik Kongo",
+   "ja": "コンゴ民主共和国",
+   "ko": "콩고 민주 공화국",
+   "it": "Repubblica Democratica del Congo"
+  },
+  {
+   "pt": "Kinshasa",
+   "en": "Kinshasa",
+   "es": "Kinsasa",
+   "fr": "Kinshasa",
+   "de": "Kinshasa",
+   "ja": "キンシャサ",
+   "ko": "킨샤사",
+   "it": "Kinshasa"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "dk": [
+  {
+   "pt": "Dinamarca",
+   "en": "Denmark",
+   "es": "Dinamarca",
+   "fr": "Danemark",
+   "de": "Dänemark",
+   "ja": "デンマーク",
+   "ko": "덴마크",
+   "it": "Danimarca"
+  },
+  {
+   "pt": "Copenhague",
+   "en": "Copenhagen",
+   "es": "Copenhague",
+   "fr": "Copenhague",
+   "de": "Kopenhagen",
+   "ja": "コペンハーゲン",
+   "ko": "코펜하겐",
+   "it": "Copenaghen"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "dj": [
+  {
+   "pt": "Djibuti",
+   "en": "Djibouti",
+   "es": "Yibuti",
+   "fr": "Djibouti",
+   "de": "Dschibuti",
+   "ja": "ジブチ",
+   "ko": "지부티",
+   "it": "Gibuti"
+  },
+  {
+   "pt": "Djibuti",
+   "en": "Djibouti",
+   "es": "Yibuti",
+   "fr": "Djibouti",
+   "de": "Dschibuti",
+   "ja": "ジブチ",
+   "ko": "지부티",
+   "it": "Gibuti"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "dm": [
+  {
+   "pt": "Dominica",
+   "en": "Dominica",
+   "es": "Dominica",
+   "fr": "Dominique",
+   "de": "Dominica",
+   "ja": "ドミニカ国",
+   "ko": "도미니카 연방",
+   "it": "Dominica"
+  },
+  {
+   "pt": "Roseau",
+   "en": "Roseau",
+   "es": "Roseau",
+   "fr": "Roseau",
+   "de": "Roseau",
+   "ja": "ロゾー",
+   "ko": "로조",
+   "it": "Roseau"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "do": [
+  {
+   "pt": "República Dominicana",
+   "en": "Dominican Republic",
+   "es": "República Dominicana",
+   "fr": "République dominicaine",
+   "de": "Dominikanische Republik",
+   "ja": "ドミニカ共和国",
+   "ko": "도미니카 공화국",
+   "it": "Repubblica Dominicana"
+  },
+  {
+   "pt": "Santo Domingo",
+   "en": "Santo Domingo",
+   "es": "Santo Domingo",
+   "fr": "Saint-Domingue",
+   "de": "Santo Domingo",
+   "ja": "サントドミンゴ",
+   "ko": "산토도밍고",
+   "it": "Santo Domingo"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "ec": [
+  {
+   "pt": "Equador",
+   "en": "Ecuador",
+   "es": "Ecuador",
+   "fr": "Équateur",
+   "de": "Ecuador",
+   "ja": "エクアドル",
+   "ko": "에콰도르",
+   "it": "Ecuador"
+  },
+  {
+   "pt": "Quito",
+   "en": "Quito",
+   "es": "Quito",
+   "fr": "Quito",
+   "de": "Quito",
+   "ja": "キト",
+   "ko": "키토",
+   "it": "Quito"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "eg": [
+  {
+   "pt": "Egito",
+   "en": "Egypt",
+   "es": "Egipto",
+   "fr": "Égypte",
+   "de": "Ägypten",
+   "ja": "エジプト",
+   "ko": "이집트",
+   "it": "Egitto"
+  },
+  {
+   "pt": "Cairo",
+   "en": "Cairo",
+   "es": "El Cairo",
+   "fr": "Le Caire",
+   "de": "Kairo",
+   "ja": "カイロ",
+   "ko": "카이로",
+   "it": "Il Cairo"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "sv": [
+  {
+   "pt": "El Salvador",
+   "en": "El Salvador",
+   "es": "El Salvador",
+   "fr": "Salvador",
+   "de": "El Salvador",
+   "ja": "エルサルバドル",
+   "ko": "엘살바도르",
+   "it": "El Salvador"
+  },
+  {
+   "pt": "San Salvador",
+   "en": "San Salvador",
+   "es": "San Salvador",
+   "fr": "San Salvador",
+   "de": "San Salvador",
+   "ja": "サンサルバドル",
+   "ko": "산살바도르",
+   "it": "San Salvador"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "gq": [
+  {
+   "pt": "Guiné Equatorial",
+   "en": "Equatorial Guinea",
+   "es": "Guinea Ecuatorial",
+   "fr": "Guinée équatoriale",
+   "de": "Äquatorialguinea",
+   "ja": "赤道ギニア",
+   "ko": "적도 기니",
+   "it": "Guinea Equatoriale"
+  },
+  {
+   "pt": "Ciudad de la Paz",
+   "en": "Ciudad de la Paz",
+   "es": "Ciudad de la Paz",
+   "fr": "Ciudad de la Paz",
+   "de": "Ciudad de la Paz",
+   "ja": "シウダー・デ・ラ・パス",
+   "ko": "시우다드데라파스",
+   "it": "Ciudad de la Paz"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "er": [
+  {
+   "pt": "Eritreia",
+   "en": "Eritrea",
+   "es": "Eritrea",
+   "fr": "Érythrée",
+   "de": "Eritrea",
+   "ja": "エリトリア",
+   "ko": "에리트레아",
+   "it": "Eritrea"
+  },
+  {
+   "pt": "Asmara",
+   "en": "Asmara",
+   "es": "Asmara",
+   "fr": "Asmara",
+   "de": "Asmara",
+   "ja": "アスマラ",
+   "ko": "아스마라",
+   "it": "Asmara"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "ee": [
+  {
+   "pt": "Estônia",
+   "en": "Estonia",
+   "es": "Estonia",
+   "fr": "Estonie",
+   "de": "Estland",
+   "ja": "エストニア",
+   "ko": "에스토니아",
+   "it": "Estonia"
+  },
+  {
+   "pt": "Tallinn",
+   "en": "Tallinn",
+   "es": "Tallin",
+   "fr": "Tallinn",
+   "de": "Tallinn",
+   "ja": "タリン",
+   "ko": "탈린",
+   "it": "Tallinn"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "sz": [
+  {
+   "pt": "Essuatíni",
+   "en": "Eswatini",
+   "es": "Esuatini",
+   "fr": "Eswatini",
+   "de": "Eswatini",
+   "ja": "エスワティニ",
+   "ko": "에스와티니",
+   "it": "Eswatini"
+  },
+  {
+   "pt": "Lobamba",
+   "en": "Lobamba",
+   "es": "Lobamba",
+   "fr": "Lobamba",
+   "de": "Lobamba",
+   "ja": "ロバンバ",
+   "ko": "로밤바",
+   "it": "Lobamba"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "et": [
+  {
+   "pt": "Etiópia",
+   "en": "Ethiopia",
+   "es": "Etiopía",
+   "fr": "Éthiopie",
+   "de": "Äthiopien",
+   "ja": "エチオピア",
+   "ko": "에티오피아",
+   "it": "Etiopia"
+  },
+  {
+   "pt": "Adis Abeba",
+   "en": "Addis Ababa",
+   "es": "Adís Abeba",
+   "fr": "Addis-Abeba",
+   "de": "Addis Abeba",
+   "ja": "アディスアベバ",
+   "ko": "아디스아바바",
+   "it": "Addis Abeba"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "fj": [
+  {
+   "pt": "Fiji",
+   "en": "Fiji",
+   "es": "Fiyi",
+   "fr": "Fidji",
+   "de": "Fidschi",
+   "ja": "フィジー",
+   "ko": "피지",
+   "it": "Figi"
+  },
+  {
+   "pt": "Suva",
+   "en": "Suva",
+   "es": "Suva",
+   "fr": "Suva",
+   "de": "Suva",
+   "ja": "スバ",
+   "ko": "수바",
+   "it": "Suva"
+  },
+  {
+   "pt": "Oceania",
+   "en": "Oceania",
+   "es": "Oceanía",
+   "fr": "Océanie",
+   "de": "Ozeanien",
+   "ja": "オセアニア",
+   "ko": "오세아니아",
+   "it": "Oceania"
+  }
+ ],
+ "fi": [
+  {
+   "pt": "Finlândia",
+   "en": "Finland",
+   "es": "Finlandia",
+   "fr": "Finlande",
+   "de": "Finnland",
+   "ja": "フィンランド",
+   "ko": "핀란드",
+   "it": "Finlandia"
+  },
+  {
+   "pt": "Helsinque",
+   "en": "Helsinki",
+   "es": "Helsinki",
+   "fr": "Helsinki",
+   "de": "Helsinki",
+   "ja": "ヘルシンキ",
+   "ko": "헬싱키",
+   "it": "Helsinki"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "fr": [
+  {
+   "pt": "França",
+   "en": "France",
+   "es": "Francia",
+   "fr": "France",
+   "de": "Frankreich",
+   "ja": "フランス",
+   "ko": "프랑스",
+   "it": "Francia"
+  },
+  {
+   "pt": "Paris",
+   "en": "Paris",
+   "es": "París",
+   "fr": "Paris",
+   "de": "Paris",
+   "ja": "パリ",
+   "ko": "파리",
+   "it": "Parigi"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "ga": [
+  {
+   "pt": "Gabão",
+   "en": "Gabon",
+   "es": "Gabón",
+   "fr": "Gabon",
+   "de": "Gabun",
+   "ja": "ガボン",
+   "ko": "가봉",
+   "it": "Gabon"
+  },
+  {
+   "pt": "Libreville",
+   "en": "Libreville",
+   "es": "Libreville",
+   "fr": "Libreville",
+   "de": "Libreville",
+   "ja": "リーブルビル",
+   "ko": "리브르빌",
+   "it": "Libreville"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "gm": [
+  {
+   "pt": "Gâmbia",
+   "en": "Gambia",
+   "es": "Gambia",
+   "fr": "Gambie",
+   "de": "Gambia",
+   "ja": "ガンビア",
+   "ko": "감비아",
+   "it": "Gambia"
+  },
+  {
+   "pt": "Banjul",
+   "en": "Banjul",
+   "es": "Banjul",
+   "fr": "Banjul",
+   "de": "Banjul",
+   "ja": "バンジュール",
+   "ko": "반줄",
+   "it": "Banjul"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "ge": [
+  {
+   "pt": "Geórgia",
+   "en": "Georgia",
+   "es": "Georgia",
+   "fr": "Géorgie",
+   "de": "Georgien",
+   "ja": "ジョージア",
+   "ko": "조지아",
+   "it": "Georgia"
+  },
+  {
+   "pt": "Tbilisi",
+   "en": "Tbilisi",
+   "es": "Tiflis",
+   "fr": "Tbilissi",
+   "de": "Tiflis",
+   "ja": "トビリシ",
+   "ko": "트빌리시",
+   "it": "Tbilisi"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "de": [
+  {
+   "pt": "Alemanha",
+   "en": "Germany",
+   "es": "Alemania",
+   "fr": "Allemagne",
+   "de": "Deutschland",
+   "ja": "ドイツ",
+   "ko": "독일",
+   "it": "Germania"
+  },
+  {
+   "pt": "Berlim",
+   "en": "Berlin",
+   "es": "Berlín",
+   "fr": "Berlin",
+   "de": "Berlin",
+   "ja": "ベルリン",
+   "ko": "베를린",
+   "it": "Berlino"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "gh": [
+  {
+   "pt": "Gana",
+   "en": "Ghana",
+   "es": "Ghana",
+   "fr": "Ghana",
+   "de": "Ghana",
+   "ja": "ガーナ",
+   "ko": "가나",
+   "it": "Ghana"
+  },
+  {
+   "pt": "Acra",
+   "en": "Accra",
+   "es": "Acra",
+   "fr": "Accra",
+   "de": "Accra",
+   "ja": "アクラ",
+   "ko": "아크라",
+   "it": "Accra"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "gr": [
+  {
+   "pt": "Grécia",
+   "en": "Greece",
+   "es": "Grecia",
+   "fr": "Grèce",
+   "de": "Griechenland",
+   "ja": "ギリシャ",
+   "ko": "그리스",
+   "it": "Grecia"
+  },
+  {
+   "pt": "Atenas",
+   "en": "Athens",
+   "es": "Atenas",
+   "fr": "Athènes",
+   "de": "Athen",
+   "ja": "アテネ",
+   "ko": "아테네",
+   "it": "Atene"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "gd": [
+  {
+   "pt": "Granada",
+   "en": "Grenada",
+   "es": "Granada",
+   "fr": "Grenade",
+   "de": "Grenada",
+   "ja": "グレナダ",
+   "ko": "그레나다",
+   "it": "Grenada"
+  },
+  {
+   "pt": "Saint George's",
+   "en": "St. George's",
+   "es": "Saint George",
+   "fr": "Saint-Georges",
+   "de": "St. George's",
+   "ja": "セントジョージズ",
+   "ko": "세인트조지스",
+   "it": "Saint George's"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "gt": [
+  {
+   "pt": "Guatemala",
+   "en": "Guatemala",
+   "es": "Guatemala",
+   "fr": "Guatemala",
+   "de": "Guatemala",
+   "ja": "グアテマラ",
+   "ko": "과테말라",
+   "it": "Guatemala"
+  },
+  {
+   "pt": "Cidade da Guatemala",
+   "en": "Guatemala City",
+   "es": "Ciudad de Guatemala",
+   "fr": "Guatemala",
+   "de": "Guatemala-Stadt",
+   "ja": "グアテマラシティ",
+   "ko": "과테말라시티",
+   "it": "Città del Guatemala"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "gn": [
+  {
+   "pt": "Guiné",
+   "en": "Guinea",
+   "es": "Guinea",
+   "fr": "Guinée",
+   "de": "Guinea",
+   "ja": "ギニア",
+   "ko": "기니",
+   "it": "Guinea"
+  },
+  {
+   "pt": "Conacri",
+   "en": "Conakry",
+   "es": "Conakri",
+   "fr": "Conakry",
+   "de": "Conakry",
+   "ja": "コナクリ",
+   "ko": "코나크리",
+   "it": "Conakry"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "gw": [
+  {
+   "pt": "Guiné-Bissau",
+   "en": "Guinea-Bissau",
+   "es": "Guinea-Bisáu",
+   "fr": "Guinée-Bissau",
+   "de": "Guinea-Bissau",
+   "ja": "ギニアビサウ",
+   "ko": "기니비사우",
+   "it": "Guinea-Bissau"
+  },
+  {
+   "pt": "Bissau",
+   "en": "Bissau",
+   "es": "Bisáu",
+   "fr": "Bissau",
+   "de": "Bissau",
+   "ja": "ビサウ",
+   "ko": "비사우",
+   "it": "Bissau"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "gy": [
+  {
+   "pt": "Guiana",
+   "en": "Guyana",
+   "es": "Guyana",
+   "fr": "Guyana",
+   "de": "Guyana",
+   "ja": "ガイアナ",
+   "ko": "가이아나",
+   "it": "Guyana"
+  },
+  {
+   "pt": "Georgetown",
+   "en": "Georgetown",
+   "es": "Georgetown",
+   "fr": "Georgetown",
+   "de": "Georgetown",
+   "ja": "ジョージタウン",
+   "ko": "조지타운",
+   "it": "Georgetown"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "ht": [
+  {
+   "pt": "Haiti",
+   "en": "Haiti",
+   "es": "Haití",
+   "fr": "Haïti",
+   "de": "Haiti",
+   "ja": "ハイチ",
+   "ko": "아이티",
+   "it": "Haiti"
+  },
+  {
+   "pt": "Porto Príncipe",
+   "en": "Port-au-Prince",
+   "es": "Puerto Príncipe",
+   "fr": "Port-au-Prince",
+   "de": "Port-au-Prince",
+   "ja": "ポルトープランス",
+   "ko": "포르토프랭스",
+   "it": "Port-au-Prince"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "hn": [
+  {
+   "pt": "Honduras",
+   "en": "Honduras",
+   "es": "Honduras",
+   "fr": "Honduras",
+   "de": "Honduras",
+   "ja": "ホンジュラス",
+   "ko": "온두라스",
+   "it": "Honduras"
+  },
+  {
+   "pt": "Tegucigalpa",
+   "en": "Tegucigalpa",
+   "es": "Tegucigalpa",
+   "fr": "Tegucigalpa",
+   "de": "Tegucigalpa",
+   "ja": "テグシガルパ",
+   "ko": "테구시갈파",
+   "it": "Tegucigalpa"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "hu": [
+  {
+   "pt": "Hungria",
+   "en": "Hungary",
+   "es": "Hungría",
+   "fr": "Hongrie",
+   "de": "Ungarn",
+   "ja": "ハンガリー",
+   "ko": "헝가리",
+   "it": "Ungheria"
+  },
+  {
+   "pt": "Budapeste",
+   "en": "Budapest",
+   "es": "Budapest",
+   "fr": "Budapest",
+   "de": "Budapest",
+   "ja": "ブダペスト",
+   "ko": "부다페스트",
+   "it": "Budapest"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "is": [
+  {
+   "pt": "Islândia",
+   "en": "Iceland",
+   "es": "Islandia",
+   "fr": "Islande",
+   "de": "Island",
+   "ja": "アイスランド",
+   "ko": "아이슬란드",
+   "it": "Islanda"
+  },
+  {
+   "pt": "Reykjavík",
+   "en": "Reykjavik",
+   "es": "Reikiavik",
+   "fr": "Reykjavik",
+   "de": "Reykjavík",
+   "ja": "レイキャビク",
+   "ko": "레이캬비크",
+   "it": "Reykjavík"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "in": [
+  {
+   "pt": "Índia",
+   "en": "India",
+   "es": "India",
+   "fr": "Inde",
+   "de": "Indien",
+   "ja": "インド",
+   "ko": "인도",
+   "it": "India"
+  },
+  {
+   "pt": "Nova Délhi",
+   "en": "New Delhi",
+   "es": "Nueva Delhi",
+   "fr": "New Delhi",
+   "de": "Neu-Delhi",
+   "ja": "ニューデリー",
+   "ko": "뉴델리",
+   "it": "Nuova Delhi"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "id": [
+  {
+   "pt": "Indonésia",
+   "en": "Indonesia",
+   "es": "Indonesia",
+   "fr": "Indonésie",
+   "de": "Indonesien",
+   "ja": "インドネシア",
+   "ko": "인도네시아",
+   "it": "Indonesia"
+  },
+  {
+   "pt": "Jacarta",
+   "en": "Jakarta",
+   "es": "Yakarta",
+   "fr": "Jakarta",
+   "de": "Jakarta",
+   "ja": "ジャカルタ",
+   "ko": "자카르타",
+   "it": "Giacarta"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "ir": [
+  {
+   "pt": "Irã",
+   "en": "Iran",
+   "es": "Irán",
+   "fr": "Iran",
+   "de": "Iran",
+   "ja": "イラン",
+   "ko": "이란",
+   "it": "Iran"
+  },
+  {
+   "pt": "Teerã",
+   "en": "Tehran",
+   "es": "Teherán",
+   "fr": "Téhéran",
+   "de": "Teheran",
+   "ja": "テヘラン",
+   "ko": "테헤란",
+   "it": "Teheran"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "iq": [
+  {
+   "pt": "Iraque",
+   "en": "Iraq",
+   "es": "Irak",
+   "fr": "Irak",
+   "de": "Irak",
+   "ja": "イラク",
+   "ko": "이라크",
+   "it": "Iraq"
+  },
+  {
+   "pt": "Bagdá",
+   "en": "Baghdad",
+   "es": "Bagdad",
+   "fr": "Bagdad",
+   "de": "Bagdad",
+   "ja": "バグダッド",
+   "ko": "바그다드",
+   "it": "Baghdad"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "ie": [
+  {
+   "pt": "Irlanda",
+   "en": "Ireland",
+   "es": "Irlanda",
+   "fr": "Irlande",
+   "de": "Irland",
+   "ja": "アイルランド",
+   "ko": "아일랜드",
+   "it": "Irlanda"
+  },
+  {
+   "pt": "Dublin",
+   "en": "Dublin",
+   "es": "Dublín",
+   "fr": "Dublin",
+   "de": "Dublin",
+   "ja": "ダブリン",
+   "ko": "더블린",
+   "it": "Dublino"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "il": [
+  {
+   "pt": "Israel",
+   "en": "Israel",
+   "es": "Israel",
+   "fr": "Israël",
+   "de": "Israel",
+   "ja": "イスラエル",
+   "ko": "이스라엘",
+   "it": "Israele"
+  },
+  {},
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "it": [
+  {
+   "pt": "Itália",
+   "en": "Italy",
+   "es": "Italia",
+   "fr": "Italie",
+   "de": "Italien",
+   "ja": "イタリア",
+   "ko": "이탈리아",
+   "it": "Italia"
+  },
+  {
+   "pt": "Roma",
+   "en": "Rome",
+   "es": "Roma",
+   "fr": "Rome",
+   "de": "Rom",
+   "ja": "ローマ",
+   "ko": "로마",
+   "it": "Roma"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "ci": [
+  {
+   "pt": "Costa do Marfim",
+   "en": "Ivory Coast",
+   "es": "Costa de Marfil",
+   "fr": "Côte d'Ivoire",
+   "de": "Elfenbeinküste",
+   "ja": "コートジボワール",
+   "ko": "코트디부아르",
+   "it": "Costa d'Avorio"
+  },
+  {
+   "pt": "Yamoussoukro",
+   "en": "Yamoussoukro",
+   "es": "Yamusukro",
+   "fr": "Yamoussoukro",
+   "de": "Yamoussoukro",
+   "ja": "ヤムスクロ",
+   "ko": "야무수크로",
+   "it": "Yamoussoukro"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "jm": [
+  {
+   "pt": "Jamaica",
+   "en": "Jamaica",
+   "es": "Jamaica",
+   "fr": "Jamaïque",
+   "de": "Jamaika",
+   "ja": "ジャマイカ",
+   "ko": "자메이카",
+   "it": "Giamaica"
+  },
+  {
+   "pt": "Kingston",
+   "en": "Kingston",
+   "es": "Kingston",
+   "fr": "Kingston",
+   "de": "Kingston",
+   "ja": "キングストン",
+   "ko": "킹스턴",
+   "it": "Kingston"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "jp": [
+  {
+   "pt": "Japão",
+   "en": "Japan",
+   "es": "Japón",
+   "fr": "Japon",
+   "de": "Japan",
+   "ja": "日本",
+   "ko": "일본",
+   "it": "Giappone"
+  },
+  {
+   "pt": "Tóquio",
+   "en": "Tokyo",
+   "es": "Tokio",
+   "fr": "Tokyo",
+   "de": "Tokio",
+   "ja": "東京",
+   "ko": "도쿄",
+   "it": "Tokyo"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "jo": [
+  {
+   "pt": "Jordânia",
+   "en": "Jordan",
+   "es": "Jordania",
+   "fr": "Jordanie",
+   "de": "Jordanien",
+   "ja": "ヨルダン",
+   "ko": "요르단",
+   "it": "Giordania"
+  },
+  {
+   "pt": "Amã",
+   "en": "Amman",
+   "es": "Amán",
+   "fr": "Amman",
+   "de": "Amman",
+   "ja": "アンマン",
+   "ko": "암만",
+   "it": "Amman"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "kz": [
+  {
+   "pt": "Cazaquistão",
+   "en": "Kazakhstan",
+   "es": "Kazajistán",
+   "fr": "Kazakhstan",
+   "de": "Kasachstan",
+   "ja": "カザフスタン",
+   "ko": "카자흐스탄",
+   "it": "Kazakistan"
+  },
+  {
+   "pt": "Astana",
+   "en": "Astana",
+   "es": "Astaná",
+   "fr": "Astana",
+   "de": "Astana",
+   "ja": "アスタナ",
+   "ko": "아스타나",
+   "it": "Astana"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "ke": [
+  {
+   "pt": "Quênia",
+   "en": "Kenya",
+   "es": "Kenia",
+   "fr": "Kenya",
+   "de": "Kenia",
+   "ja": "ケニア",
+   "ko": "케냐",
+   "it": "Kenya"
+  },
+  {
+   "pt": "Nairóbi",
+   "en": "Nairobi",
+   "es": "Nairobi",
+   "fr": "Nairobi",
+   "de": "Nairobi",
+   "ja": "ナイロビ",
+   "ko": "나이로비",
+   "it": "Nairobi"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "ki": [
+  {
+   "pt": "Kiribati",
+   "en": "Kiribati",
+   "es": "Kiribati",
+   "fr": "Kiribati",
+   "de": "Kiribati",
+   "ja": "キリバス",
+   "ko": "키리바시",
+   "it": "Kiribati"
+  },
+  {
+   "pt": "Tarawa do Sul",
+   "en": "South Tarawa",
+   "es": "Tarawa Sur",
+   "fr": "Tarawa-Sud",
+   "de": "Süd-Tarawa",
+   "ja": "南タラワ",
+   "ko": "사우스타라와",
+   "it": "Tarawa Sud"
+  },
+  {
+   "pt": "Oceania",
+   "en": "Oceania",
+   "es": "Oceanía",
+   "fr": "Océanie",
+   "de": "Ozeanien",
+   "ja": "オセアニア",
+   "ko": "오세아니아",
+   "it": "Oceania"
+  }
+ ],
+ "xk": [
+  {
+   "pt": "Kosovo",
+   "en": "Kosovo",
+   "es": "Kosovo",
+   "fr": "Kosovo",
+   "de": "Kosovo",
+   "ja": "コソボ",
+   "ko": "코소보",
+   "it": "Kosovo"
+  },
+  {
+   "pt": "Pristina",
+   "en": "Pristina",
+   "es": "Pristina",
+   "fr": "Pristina",
+   "de": "Pristina",
+   "ja": "プリシュティナ",
+   "ko": "프리슈티나",
+   "it": "Pristina"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "kw": [
+  {
+   "pt": "Kuwait",
+   "en": "Kuwait",
+   "es": "Kuwait",
+   "fr": "Koweït",
+   "de": "Kuwait",
+   "ja": "クウェート",
+   "ko": "쿠웨이트",
+   "it": "Kuwait"
+  },
+  {
+   "pt": "Cidade do Kuwait",
+   "en": "Kuwait City",
+   "es": "Ciudad de Kuwait",
+   "fr": "Koweït",
+   "de": "Kuwait-Stadt",
+   "ja": "クウェート市",
+   "ko": "쿠웨이트시",
+   "it": "Città del Kuwait"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "kg": [
+  {
+   "pt": "Quirguistão",
+   "en": "Kyrgyzstan",
+   "es": "Kirguistán",
+   "fr": "Kirghizistan",
+   "de": "Kirgisistan",
+   "ja": "キルギス",
+   "ko": "키르기스스탄",
+   "it": "Kirghizistan"
+  },
+  {
+   "pt": "Bishkek",
+   "en": "Bishkek",
+   "es": "Biskek",
+   "fr": "Bichkek",
+   "de": "Bischkek",
+   "ja": "ビシュケク",
+   "ko": "비슈케크",
+   "it": "Bishkek"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "la": [
+  {
+   "pt": "Laos",
+   "en": "Laos",
+   "es": "Laos",
+   "fr": "Laos",
+   "de": "Laos",
+   "ja": "ラオス",
+   "ko": "라오스",
+   "it": "Laos"
+  },
+  {
+   "pt": "Vientiane",
+   "en": "Vientiane",
+   "es": "Vientián",
+   "fr": "Vientiane",
+   "de": "Vientiane",
+   "ja": "ビエンチャン",
+   "ko": "비엔티안",
+   "it": "Vientiane"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "lv": [
+  {
+   "pt": "Letônia",
+   "en": "Latvia",
+   "es": "Letonia",
+   "fr": "Lettonie",
+   "de": "Lettland",
+   "ja": "ラトビア",
+   "ko": "라트비아",
+   "it": "Lettonia"
+  },
+  {
+   "pt": "Riga",
+   "en": "Riga",
+   "es": "Riga",
+   "fr": "Riga",
+   "de": "Riga",
+   "ja": "リガ",
+   "ko": "리가",
+   "it": "Riga"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "lb": [
+  {
+   "pt": "Líbano",
+   "en": "Lebanon",
+   "es": "Líbano",
+   "fr": "Liban",
+   "de": "Libanon",
+   "ja": "レバノン",
+   "ko": "레바논",
+   "it": "Libano"
+  },
+  {
+   "pt": "Beirute",
+   "en": "Beirut",
+   "es": "Beirut",
+   "fr": "Beyrouth",
+   "de": "Beirut",
+   "ja": "ベイルート",
+   "ko": "베이루트",
+   "it": "Beirut"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "ls": [
+  {
+   "pt": "Lesoto",
+   "en": "Lesotho",
+   "es": "Lesoto",
+   "fr": "Lesotho",
+   "de": "Lesotho",
+   "ja": "レソト",
+   "ko": "레소토",
+   "it": "Lesotho"
+  },
+  {
+   "pt": "Maseru",
+   "en": "Maseru",
+   "es": "Maseru",
+   "fr": "Maseru",
+   "de": "Maseru",
+   "ja": "マセル",
+   "ko": "마세루",
+   "it": "Maseru"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "lr": [
+  {
+   "pt": "Libéria",
+   "en": "Liberia",
+   "es": "Liberia",
+   "fr": "Liberia",
+   "de": "Liberia",
+   "ja": "リベリア",
+   "ko": "라이베리아",
+   "it": "Liberia"
+  },
+  {
+   "pt": "Monróvia",
+   "en": "Monrovia",
+   "es": "Monrovia",
+   "fr": "Monrovia",
+   "de": "Monrovia",
+   "ja": "モンロビア",
+   "ko": "몬로비아",
+   "it": "Monrovia"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "ly": [
+  {
+   "pt": "Líbia",
+   "en": "Libya",
+   "es": "Libia",
+   "fr": "Libye",
+   "de": "Libyen",
+   "ja": "リビア",
+   "ko": "리비아",
+   "it": "Libia"
+  },
+  {
+   "pt": "Trípoli",
+   "en": "Tripoli",
+   "es": "Trípoli",
+   "fr": "Tripoli",
+   "de": "Tripolis",
+   "ja": "トリポリ",
+   "ko": "트리폴리",
+   "it": "Tripoli"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "li": [
+  {
+   "pt": "Liechtenstein",
+   "en": "Liechtenstein",
+   "es": "Liechtenstein",
+   "fr": "Liechtenstein",
+   "de": "Liechtenstein",
+   "ja": "リヒテンシュタイン",
+   "ko": "리히텐슈타인",
+   "it": "Liechtenstein"
+  },
+  {
+   "pt": "Vaduz",
+   "en": "Vaduz",
+   "es": "Vaduz",
+   "fr": "Vaduz",
+   "de": "Vaduz",
+   "ja": "ファドーツ",
+   "ko": "파두츠",
+   "it": "Vaduz"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "lt": [
+  {
+   "pt": "Lituânia",
+   "en": "Lithuania",
+   "es": "Lituania",
+   "fr": "Lituanie",
+   "de": "Litauen",
+   "ja": "リトアニア",
+   "ko": "리투아니아",
+   "it": "Lituania"
+  },
+  {
+   "pt": "Vílnius",
+   "en": "Vilnius",
+   "es": "Vilna",
+   "fr": "Vilnius",
+   "de": "Vilnius",
+   "ja": "ビリニュス",
+   "ko": "빌뉴스",
+   "it": "Vilnius"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "lu": [
+  {
+   "pt": "Luxemburgo",
+   "en": "Luxembourg",
+   "es": "Luxemburgo",
+   "fr": "Luxembourg",
+   "de": "Luxemburg",
+   "ja": "ルクセンブルク",
+   "ko": "룩셈부르크",
+   "it": "Lussemburgo"
+  },
+  {
+   "pt": "Luxemburgo",
+   "en": "Luxembourg",
+   "es": "Luxemburgo",
+   "fr": "Luxembourg",
+   "de": "Luxemburg",
+   "ja": "ルクセンブルク",
+   "ko": "룩셈부르크",
+   "it": "Lussemburgo"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "mg": [
+  {
+   "pt": "Madagascar",
+   "en": "Madagascar",
+   "es": "Madagascar",
+   "fr": "Madagascar",
+   "de": "Madagaskar",
+   "ja": "マダガスカル",
+   "ko": "마다가스카르",
+   "it": "Madagascar"
+  },
+  {
+   "pt": "Antananarivo",
+   "en": "Antananarivo",
+   "es": "Antananarivo",
+   "fr": "Antananarivo",
+   "de": "Antananarivo",
+   "ja": "アンタナナリボ",
+   "ko": "안타나나리보",
+   "it": "Antananarivo"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "mw": [
+  {
+   "pt": "Malaui",
+   "en": "Malawi",
+   "es": "Malaui",
+   "fr": "Malawi",
+   "de": "Malawi",
+   "ja": "マラウイ",
+   "ko": "말라위",
+   "it": "Malawi"
+  },
+  {
+   "pt": "Lilongwe",
+   "en": "Lilongwe",
+   "es": "Lilongüe",
+   "fr": "Lilongwe",
+   "de": "Lilongwe",
+   "ja": "リロングウェ",
+   "ko": "릴롱궤",
+   "it": "Lilongwe"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "my": [
+  {
+   "pt": "Malásia",
+   "en": "Malaysia",
+   "es": "Malasia",
+   "fr": "Malaisie",
+   "de": "Malaysia",
+   "ja": "マレーシア",
+   "ko": "말레이시아",
+   "it": "Malaysia"
+  },
+  {
+   "pt": "Kuala Lumpur",
+   "en": "Kuala Lumpur",
+   "es": "Kuala Lumpur",
+   "fr": "Kuala Lumpur",
+   "de": "Kuala Lumpur",
+   "ja": "クアラルンプール",
+   "ko": "쿠알라룸푸르",
+   "it": "Kuala Lumpur"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "mv": [
+  {
+   "pt": "Maldivas",
+   "en": "Maldives",
+   "es": "Maldivas",
+   "fr": "Maldives",
+   "de": "Malediven",
+   "ja": "モルディブ",
+   "ko": "몰디브",
+   "it": "Maldive"
+  },
+  {
+   "pt": "Malé",
+   "en": "Malé",
+   "es": "Malé",
+   "fr": "Malé",
+   "de": "Malé",
+   "ja": "マレ",
+   "ko": "말레",
+   "it": "Malé"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "ml": [
+  {
+   "pt": "Mali",
+   "en": "Mali",
+   "es": "Mali",
+   "fr": "Mali",
+   "de": "Mali",
+   "ja": "マリ",
+   "ko": "말리",
+   "it": "Mali"
+  },
+  {
+   "pt": "Bamako",
+   "en": "Bamako",
+   "es": "Bamako",
+   "fr": "Bamako",
+   "de": "Bamako",
+   "ja": "バマコ",
+   "ko": "바마코",
+   "it": "Bamako"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "mt": [
+  {
+   "pt": "Malta",
+   "en": "Malta",
+   "es": "Malta",
+   "fr": "Malte",
+   "de": "Malta",
+   "ja": "マルタ",
+   "ko": "몰타",
+   "it": "Malta"
+  },
+  {
+   "pt": "Valeta",
+   "en": "Valletta",
+   "es": "La Valeta",
+   "fr": "La Valette",
+   "de": "Valletta",
+   "ja": "バレッタ",
+   "ko": "발레타",
+   "it": "La Valletta"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "mh": [
+  {
+   "pt": "Ilhas Marshall",
+   "en": "Marshall Islands",
+   "es": "Islas Marshall",
+   "fr": "Îles Marshall",
+   "de": "Marshallinseln",
+   "ja": "マーシャル諸島",
+   "ko": "마셜 제도",
+   "it": "Isole Marshall"
+  },
+  {
+   "pt": "Majuro",
+   "en": "Majuro",
+   "es": "Majuro",
+   "fr": "Majuro",
+   "de": "Majuro",
+   "ja": "マジュロ",
+   "ko": "마주로",
+   "it": "Majuro"
+  },
+  {
+   "pt": "Oceania",
+   "en": "Oceania",
+   "es": "Oceanía",
+   "fr": "Océanie",
+   "de": "Ozeanien",
+   "ja": "オセアニア",
+   "ko": "오세아니아",
+   "it": "Oceania"
+  }
+ ],
+ "mr": [
+  {
+   "pt": "Mauritânia",
+   "en": "Mauritania",
+   "es": "Mauritania",
+   "fr": "Mauritanie",
+   "de": "Mauretanien",
+   "ja": "モーリタニア",
+   "ko": "모리타니",
+   "it": "Mauritania"
+  },
+  {
+   "pt": "Nouakchott",
+   "en": "Nouakchott",
+   "es": "Nuakchot",
+   "fr": "Nouakchott",
+   "de": "Nouakchott",
+   "ja": "ヌアクショット",
+   "ko": "누악쇼트",
+   "it": "Nouakchott"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "mu": [
+  {
+   "pt": "Maurício",
+   "en": "Mauritius",
+   "es": "Mauricio",
+   "fr": "Maurice",
+   "de": "Mauritius",
+   "ja": "モーリシャス",
+   "ko": "모리셔스",
+   "it": "Mauritius"
+  },
+  {
+   "pt": "Port Louis",
+   "en": "Port Louis",
+   "es": "Port-Louis",
+   "fr": "Port-Louis",
+   "de": "Port Louis",
+   "ja": "ポートルイス",
+   "ko": "포트루이스",
+   "it": "Port Louis"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "mx": [
+  {
+   "pt": "México",
+   "en": "Mexico",
+   "es": "México",
+   "fr": "Mexique",
+   "de": "Mexiko",
+   "ja": "メキシコ",
+   "ko": "멕시코",
+   "it": "Messico"
+  },
+  {
+   "pt": "Cidade do México",
+   "en": "Mexico City",
+   "es": "Ciudad de México",
+   "fr": "Mexico",
+   "de": "Mexiko-Stadt",
+   "ja": "メキシコシティ",
+   "ko": "멕시코시티",
+   "it": "Città del Messico"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "fm": [
+  {
+   "pt": "Micronésia",
+   "en": "Micronesia",
+   "es": "Micronesia",
+   "fr": "Micronésie",
+   "de": "Mikronesien",
+   "ja": "ミクロネシア",
+   "ko": "미크로네시아",
+   "it": "Micronesia"
+  },
+  {
+   "pt": "Palikir",
+   "en": "Palikir",
+   "es": "Palikir",
+   "fr": "Palikir",
+   "de": "Palikir",
+   "ja": "パリキール",
+   "ko": "팔리키르",
+   "it": "Palikir"
+  },
+  {
+   "pt": "Oceania",
+   "en": "Oceania",
+   "es": "Oceanía",
+   "fr": "Océanie",
+   "de": "Ozeanien",
+   "ja": "オセアニア",
+   "ko": "오세아니아",
+   "it": "Oceania"
+  }
+ ],
+ "md": [
+  {
+   "pt": "Moldávia",
+   "en": "Moldova",
+   "es": "Moldavia",
+   "fr": "Moldavie",
+   "de": "Moldau",
+   "ja": "モルドバ",
+   "ko": "몰도바",
+   "it": "Moldavia"
+  },
+  {
+   "pt": "Chisinau",
+   "en": "Chișinău",
+   "es": "Chisináu",
+   "fr": "Chisinau",
+   "de": "Chișinău",
+   "ja": "キシナウ",
+   "ko": "키시너우",
+   "it": "Chișinău"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "mc": [
+  {
+   "pt": "Mônaco",
+   "en": "Monaco",
+   "es": "Mónaco",
+   "fr": "Monaco",
+   "de": "Monaco",
+   "ja": "モナコ",
+   "ko": "모나코",
+   "it": "Monaco"
+  },
+  {
+   "pt": "Mônaco",
+   "en": "Monaco",
+   "es": "Mónaco",
+   "fr": "Monaco",
+   "de": "Monaco",
+   "ja": "モナコ",
+   "ko": "모나코",
+   "it": "Monaco"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "mn": [
+  {
+   "pt": "Mongólia",
+   "en": "Mongolia",
+   "es": "Mongolia",
+   "fr": "Mongolie",
+   "de": "Mongolei",
+   "ja": "モンゴル",
+   "ko": "몽골",
+   "it": "Mongolia"
+  },
+  {
+   "pt": "Ulan Bator",
+   "en": "Ulan Bator",
+   "es": "Ulán Bator",
+   "fr": "Oulan-Bator",
+   "de": "Ulan-Bator",
+   "ja": "ウランバートル",
+   "ko": "울란바토르",
+   "it": "Ulan Bator"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "me": [
+  {
+   "pt": "Montenegro",
+   "en": "Montenegro",
+   "es": "Montenegro",
+   "fr": "Monténégro",
+   "de": "Montenegro",
+   "ja": "モンテネグロ",
+   "ko": "몬테네그로",
+   "it": "Montenegro"
+  },
+  {
+   "pt": "Podgorica",
+   "en": "Podgorica",
+   "es": "Podgorica",
+   "fr": "Podgorica",
+   "de": "Podgorica",
+   "ja": "ポドゴリツァ",
+   "ko": "포드고리차",
+   "it": "Podgorica"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "ma": [
+  {
+   "pt": "Marrocos",
+   "en": "Morocco",
+   "es": "Marruecos",
+   "fr": "Maroc",
+   "de": "Marokko",
+   "ja": "モロッコ",
+   "ko": "모로코",
+   "it": "Marocco"
+  },
+  {
+   "pt": "Rabat",
+   "en": "Rabat",
+   "es": "Rabat",
+   "fr": "Rabat",
+   "de": "Rabat",
+   "ja": "ラバト",
+   "ko": "라바트",
+   "it": "Rabat"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "mz": [
+  {
+   "pt": "Moçambique",
+   "en": "Mozambique",
+   "es": "Mozambique",
+   "fr": "Mozambique",
+   "de": "Mosambik",
+   "ja": "モザンビーク",
+   "ko": "모잠비크",
+   "it": "Mozambico"
+  },
+  {
+   "pt": "Maputo",
+   "en": "Maputo",
+   "es": "Maputo",
+   "fr": "Maputo",
+   "de": "Maputo",
+   "ja": "マプト",
+   "ko": "마푸투",
+   "it": "Maputo"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "mm": [
+  {
+   "pt": "Myanmar",
+   "en": "Myanmar",
+   "es": "Myanmar",
+   "fr": "Birmanie",
+   "de": "Myanmar",
+   "ja": "ミャンマー",
+   "ko": "미얀마",
+   "it": "Myanmar"
+  },
+  {
+   "pt": "Naypyidaw",
+   "en": "Naypyidaw",
+   "es": "Naipyidó",
+   "fr": "Naypyidaw",
+   "de": "Naypyidaw",
+   "ja": "ネーピードー",
+   "ko": "네피도",
+   "it": "Naypyidaw"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "na": [
+  {
+   "pt": "Namíbia",
+   "en": "Namibia",
+   "es": "Namibia",
+   "fr": "Namibie",
+   "de": "Namibia",
+   "ja": "ナミビア",
+   "ko": "나미비아",
+   "it": "Namibia"
+  },
+  {
+   "pt": "Windhoek",
+   "en": "Windhoek",
+   "es": "Windhoek",
+   "fr": "Windhoek",
+   "de": "Windhoek",
+   "ja": "ウィントフック",
+   "ko": "빈트후크",
+   "it": "Windhoek"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "nr": [
+  {
+   "pt": "Nauru",
+   "en": "Nauru",
+   "es": "Nauru",
+   "fr": "Nauru",
+   "de": "Nauru",
+   "ja": "ナウル",
+   "ko": "나우루",
+   "it": "Nauru"
+  },
+  {
+   "pt": "Yaren",
+   "en": "Yaren",
+   "es": "Yaren",
+   "fr": "Yaren",
+   "de": "Yaren",
+   "ja": "ヤレン",
+   "ko": "야렌",
+   "it": "Yaren"
+  },
+  {
+   "pt": "Oceania",
+   "en": "Oceania",
+   "es": "Oceanía",
+   "fr": "Océanie",
+   "de": "Ozeanien",
+   "ja": "オセアニア",
+   "ko": "오세아니아",
+   "it": "Oceania"
+  }
+ ],
+ "np": [
+  {
+   "pt": "Nepal",
+   "en": "Nepal",
+   "es": "Nepal",
+   "fr": "Népal",
+   "de": "Nepal",
+   "ja": "ネパール",
+   "ko": "네팔",
+   "it": "Nepal"
+  },
+  {
+   "pt": "Catmandu",
+   "en": "Kathmandu",
+   "es": "Katmandú",
+   "fr": "Katmandou",
+   "de": "Kathmandu",
+   "ja": "カトマンズ",
+   "ko": "카트만두",
+   "it": "Kathmandu"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "nl": [
+  {
+   "pt": "Países Baixos",
+   "en": "Netherlands",
+   "es": "Países Bajos",
+   "fr": "Pays-Bas",
+   "de": "Niederlande",
+   "ja": "オランダ",
+   "ko": "네덜란드",
+   "it": "Paesi Bassi"
+  },
+  {
+   "pt": "Amsterdã",
+   "en": "Amsterdam",
+   "es": "Ámsterdam",
+   "fr": "Amsterdam",
+   "de": "Amsterdam",
+   "ja": "アムステルダム",
+   "ko": "암스테르담",
+   "it": "Amsterdam"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "nz": [
+  {
+   "pt": "Nova Zelândia",
+   "en": "New Zealand",
+   "es": "Nueva Zelanda",
+   "fr": "Nouvelle-Zélande",
+   "de": "Neuseeland",
+   "ja": "ニュージーランド",
+   "ko": "뉴질랜드",
+   "it": "Nuova Zelanda"
+  },
+  {
+   "pt": "Wellington",
+   "en": "Wellington",
+   "es": "Wellington",
+   "fr": "Wellington",
+   "de": "Wellington",
+   "ja": "ウェリントン",
+   "ko": "웰링턴",
+   "it": "Wellington"
+  },
+  {
+   "pt": "Oceania",
+   "en": "Oceania",
+   "es": "Oceanía",
+   "fr": "Océanie",
+   "de": "Ozeanien",
+   "ja": "オセアニア",
+   "ko": "오세아니아",
+   "it": "Oceania"
+  }
+ ],
+ "ni": [
+  {
+   "pt": "Nicarágua",
+   "en": "Nicaragua",
+   "es": "Nicaragua",
+   "fr": "Nicaragua",
+   "de": "Nicaragua",
+   "ja": "ニカラグア",
+   "ko": "니카라과",
+   "it": "Nicaragua"
+  },
+  {
+   "pt": "Manágua",
+   "en": "Managua",
+   "es": "Managua",
+   "fr": "Managua",
+   "de": "Managua",
+   "ja": "マナグア",
+   "ko": "마나과",
+   "it": "Managua"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "ne": [
+  {
+   "pt": "Níger",
+   "en": "Niger",
+   "es": "Níger",
+   "fr": "Niger",
+   "de": "Niger",
+   "ja": "ニジェール",
+   "ko": "니제르",
+   "it": "Niger"
+  },
+  {
+   "pt": "Niamey",
+   "en": "Niamey",
+   "es": "Niamey",
+   "fr": "Niamey",
+   "de": "Niamey",
+   "ja": "ニアメ",
+   "ko": "니아메",
+   "it": "Niamey"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "ng": [
+  {
+   "pt": "Nigéria",
+   "en": "Nigeria",
+   "es": "Nigeria",
+   "fr": "Nigeria",
+   "de": "Nigeria",
+   "ja": "ナイジェリア",
+   "ko": "나이지리아",
+   "it": "Nigeria"
+  },
+  {
+   "pt": "Abuja",
+   "en": "Abuja",
+   "es": "Abuya",
+   "fr": "Abuja",
+   "de": "Abuja",
+   "ja": "アブジャ",
+   "ko": "아부자",
+   "it": "Abuja"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "kp": [
+  {
+   "pt": "Coreia do Norte",
+   "en": "North Korea",
+   "es": "Corea del Norte",
+   "fr": "Corée du Nord",
+   "de": "Nordkorea",
+   "ja": "北朝鮮",
+   "ko": "북한",
+   "it": "Corea del Nord"
+  },
+  {
+   "pt": "Pyongyang",
+   "en": "Pyongyang",
+   "es": "Pionyang",
+   "fr": "Pyongyang",
+   "de": "Pjöngjang",
+   "ja": "ピョンヤン",
+   "ko": "평양",
+   "it": "Pyongyang"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "mk": [
+  {
+   "pt": "Macedônia do Norte",
+   "en": "North Macedonia",
+   "es": "Macedonia del Norte",
+   "fr": "Macédoine du Nord",
+   "de": "Nordmazedonien",
+   "ja": "北マケドニア",
+   "ko": "북마케도니아",
+   "it": "Macedonia del Nord"
+  },
+  {
+   "pt": "Escópia",
+   "en": "Skopje",
+   "es": "Skopie",
+   "fr": "Skopje",
+   "de": "Skopje",
+   "ja": "スコピエ",
+   "ko": "스코페",
+   "it": "Skopje"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "no": [
+  {
+   "pt": "Noruega",
+   "en": "Norway",
+   "es": "Noruega",
+   "fr": "Norvège",
+   "de": "Norwegen",
+   "ja": "ノルウェー",
+   "ko": "노르웨이",
+   "it": "Norvegia"
+  },
+  {
+   "pt": "Oslo",
+   "en": "Oslo",
+   "es": "Oslo",
+   "fr": "Oslo",
+   "de": "Oslo",
+   "ja": "オスロ",
+   "ko": "오슬로",
+   "it": "Oslo"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "om": [
+  {
+   "pt": "Omã",
+   "en": "Oman",
+   "es": "Omán",
+   "fr": "Oman",
+   "de": "Oman",
+   "ja": "オマーン",
+   "ko": "오만",
+   "it": "Oman"
+  },
+  {
+   "pt": "Mascate",
+   "en": "Muscat",
+   "es": "Mascate",
+   "fr": "Mascate",
+   "de": "Maskat",
+   "ja": "マスカット",
+   "ko": "무스카트",
+   "it": "Mascate"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "pk": [
+  {
+   "pt": "Paquistão",
+   "en": "Pakistan",
+   "es": "Pakistán",
+   "fr": "Pakistan",
+   "de": "Pakistan",
+   "ja": "パキスタン",
+   "ko": "파키스탄",
+   "it": "Pakistan"
+  },
+  {
+   "pt": "Islamabad",
+   "en": "Islamabad",
+   "es": "Islamabad",
+   "fr": "Islamabad",
+   "de": "Islamabad",
+   "ja": "イスラマバード",
+   "ko": "이슬라마바드",
+   "it": "Islamabad"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "pw": [
+  {
+   "pt": "Palau",
+   "en": "Palau",
+   "es": "Palaos",
+   "fr": "Palaos",
+   "de": "Palau",
+   "ja": "パラオ",
+   "ko": "팔라우",
+   "it": "Palau"
+  },
+  {
+   "pt": "Ngerulmud",
+   "en": "Ngerulmud",
+   "es": "Ngerulmud",
+   "fr": "Ngerulmud",
+   "de": "Ngerulmud",
+   "ja": "マルキョク",
+   "ko": "응게룰무드",
+   "it": "Ngerulmud"
+  },
+  {
+   "pt": "Oceania",
+   "en": "Oceania",
+   "es": "Oceanía",
+   "fr": "Océanie",
+   "de": "Ozeanien",
+   "ja": "オセアニア",
+   "ko": "오세아니아",
+   "it": "Oceania"
+  }
+ ],
+ "ps": [
+  {
+   "pt": "Palestina",
+   "en": "Palestine",
+   "es": "Palestina",
+   "fr": "Palestine",
+   "de": "Palästina",
+   "ja": "パレスチナ",
+   "ko": "팔레스타인",
+   "it": "Palestina"
+  },
+  {},
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "pa": [
+  {
+   "pt": "Panamá",
+   "en": "Panama",
+   "es": "Panamá",
+   "fr": "Panama",
+   "de": "Panama",
+   "ja": "パナマ",
+   "ko": "파나마",
+   "it": "Panama"
+  },
+  {
+   "pt": "Cidade do Panamá",
+   "en": "Panama City",
+   "es": "Ciudad de Panamá",
+   "fr": "Panama",
+   "de": "Panama-Stadt",
+   "ja": "パナマシティ",
+   "ko": "파나마시티",
+   "it": "Città di Panama"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "pg": [
+  {
+   "pt": "Papua Nova Guiné",
+   "en": "Papua New Guinea",
+   "es": "Papúa Nueva Guinea",
+   "fr": "Papouasie-Nouvelle-Guinée",
+   "de": "Papua-Neuguinea",
+   "ja": "パプアニューギニア",
+   "ko": "파푸아뉴기니",
+   "it": "Papua Nuova Guinea"
+  },
+  {
+   "pt": "Port Moresby",
+   "en": "Port Moresby",
+   "es": "Puerto Moresby",
+   "fr": "Port Moresby",
+   "de": "Port Moresby",
+   "ja": "ポートモレスビー",
+   "ko": "포트모르즈비",
+   "it": "Port Moresby"
+  },
+  {
+   "pt": "Oceania",
+   "en": "Oceania",
+   "es": "Oceanía",
+   "fr": "Océanie",
+   "de": "Ozeanien",
+   "ja": "オセアニア",
+   "ko": "오세아니아",
+   "it": "Oceania"
+  }
+ ],
+ "py": [
+  {
+   "pt": "Paraguai",
+   "en": "Paraguay",
+   "es": "Paraguay",
+   "fr": "Paraguay",
+   "de": "Paraguay",
+   "ja": "パラグアイ",
+   "ko": "파라과이",
+   "it": "Paraguay"
+  },
+  {
+   "pt": "Assunção",
+   "en": "Asunción",
+   "es": "Asunción",
+   "fr": "Asuncion",
+   "de": "Asunción",
+   "ja": "アスンシオン",
+   "ko": "아순시온",
+   "it": "Asunción"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "pe": [
+  {
+   "pt": "Peru",
+   "en": "Peru",
+   "es": "Perú",
+   "fr": "Pérou",
+   "de": "Peru",
+   "ja": "ペルー",
+   "ko": "페루",
+   "it": "Perù"
+  },
+  {
+   "pt": "Lima",
+   "en": "Lima",
+   "es": "Lima",
+   "fr": "Lima",
+   "de": "Lima",
+   "ja": "リマ",
+   "ko": "리마",
+   "it": "Lima"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "ph": [
+  {
+   "pt": "Filipinas",
+   "en": "Philippines",
+   "es": "Filipinas",
+   "fr": "Philippines",
+   "de": "Philippinen",
+   "ja": "フィリピン",
+   "ko": "필리핀",
+   "it": "Filippine"
+  },
+  {
+   "pt": "Manila",
+   "en": "Manila",
+   "es": "Manila",
+   "fr": "Manille",
+   "de": "Manila",
+   "ja": "マニラ",
+   "ko": "마닐라",
+   "it": "Manila"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "pl": [
+  {
+   "pt": "Polônia",
+   "en": "Poland",
+   "es": "Polonia",
+   "fr": "Pologne",
+   "de": "Polen",
+   "ja": "ポーランド",
+   "ko": "폴란드",
+   "it": "Polonia"
+  },
+  {
+   "pt": "Varsóvia",
+   "en": "Warsaw",
+   "es": "Varsovia",
+   "fr": "Varsovie",
+   "de": "Warschau",
+   "ja": "ワルシャワ",
+   "ko": "바르샤바",
+   "it": "Varsavia"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "pt": [
+  {
+   "pt": "Portugal",
+   "en": "Portugal",
+   "es": "Portugal",
+   "fr": "Portugal",
+   "de": "Portugal",
+   "ja": "ポルトガル",
+   "ko": "포르투갈",
+   "it": "Portogallo"
+  },
+  {
+   "pt": "Lisboa",
+   "en": "Lisbon",
+   "es": "Lisboa",
+   "fr": "Lisbonne",
+   "de": "Lissabon",
+   "ja": "リスボン",
+   "ko": "리스본",
+   "it": "Lisbona"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "qa": [
+  {
+   "pt": "Catar",
+   "en": "Qatar",
+   "es": "Catar",
+   "fr": "Qatar",
+   "de": "Katar",
+   "ja": "カタール",
+   "ko": "카타르",
+   "it": "Qatar"
+  },
+  {
+   "pt": "Doha",
+   "en": "Doha",
+   "es": "Doha",
+   "fr": "Doha",
+   "de": "Doha",
+   "ja": "ドーハ",
+   "ko": "도하",
+   "it": "Doha"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "ro": [
+  {
+   "pt": "Romênia",
+   "en": "Romania",
+   "es": "Rumania",
+   "fr": "Roumanie",
+   "de": "Rumänien",
+   "ja": "ルーマニア",
+   "ko": "루마니아",
+   "it": "Romania"
+  },
+  {
+   "pt": "Bucareste",
+   "en": "Bucharest",
+   "es": "Bucarest",
+   "fr": "Bucarest",
+   "de": "Bukarest",
+   "ja": "ブカレスト",
+   "ko": "부쿠레슈티",
+   "it": "Bucarest"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "ru": [
+  {
+   "pt": "Rússia",
+   "en": "Russia",
+   "es": "Rusia",
+   "fr": "Russie",
+   "de": "Russland",
+   "ja": "ロシア",
+   "ko": "러시아",
+   "it": "Russia"
+  },
+  {
+   "pt": "Moscou",
+   "en": "Moscow",
+   "es": "Moscú",
+   "fr": "Moscou",
+   "de": "Moskau",
+   "ja": "モスクワ",
+   "ko": "모스크바",
+   "it": "Mosca"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "rw": [
+  {
+   "pt": "Ruanda",
+   "en": "Rwanda",
+   "es": "Ruanda",
+   "fr": "Rwanda",
+   "de": "Ruanda",
+   "ja": "ルワンダ",
+   "ko": "르완다",
+   "it": "Ruanda"
+  },
+  {
+   "pt": "Kigali",
+   "en": "Kigali",
+   "es": "Kigali",
+   "fr": "Kigali",
+   "de": "Kigali",
+   "ja": "キガリ",
+   "ko": "키갈리",
+   "it": "Kigali"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "kn": [
+  {
+   "pt": "São Cristóvão e Nevis",
+   "en": "Saint Kitts and Nevis",
+   "es": "San Cristóbal y Nieves",
+   "fr": "Saint-Christophe-et-Niévès",
+   "de": "St. Kitts und Nevis",
+   "ja": "セントクリストファー・ネービス",
+   "ko": "세인트키츠 네비스",
+   "it": "Saint Kitts e Nevis"
+  },
+  {
+   "pt": "Basseterre",
+   "en": "Basseterre",
+   "es": "Basseterre",
+   "fr": "Basseterre",
+   "de": "Basseterre",
+   "ja": "バセテール",
+   "ko": "바스테르",
+   "it": "Basseterre"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "lc": [
+  {
+   "pt": "Santa Lúcia",
+   "en": "Saint Lucia",
+   "es": "Santa Lucía",
+   "fr": "Sainte-Lucie",
+   "de": "St. Lucia",
+   "ja": "セントルシア",
+   "ko": "세인트루시아",
+   "it": "Saint Lucia"
+  },
+  {
+   "pt": "Castries",
+   "en": "Castries",
+   "es": "Castries",
+   "fr": "Castries",
+   "de": "Castries",
+   "ja": "カストリーズ",
+   "ko": "캐스트리스",
+   "it": "Castries"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "vc": [
+  {
+   "pt": "São Vicente e Granadinas",
+   "en": "Saint Vincent and the Grenadines",
+   "es": "San Vicente y las Granadinas",
+   "fr": "Saint-Vincent-et-les-Grenadines",
+   "de": "St. Vincent und die Grenadinen",
+   "ja": "セントビンセント・グレナディーン",
+   "ko": "세인트빈센트 그레나딘",
+   "it": "Saint Vincent e Grenadine"
+  },
+  {
+   "pt": "Kingstown",
+   "en": "Kingstown",
+   "es": "Kingstown",
+   "fr": "Kingstown",
+   "de": "Kingstown",
+   "ja": "キングスタウン",
+   "ko": "킹스타운",
+   "it": "Kingstown"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "ws": [
+  {
+   "pt": "Samoa",
+   "en": "Samoa",
+   "es": "Samoa",
+   "fr": "Samoa",
+   "de": "Samoa",
+   "ja": "サモア",
+   "ko": "사모아",
+   "it": "Samoa"
+  },
+  {
+   "pt": "Apia",
+   "en": "Apia",
+   "es": "Apia",
+   "fr": "Apia",
+   "de": "Apia",
+   "ja": "アピア",
+   "ko": "아피아",
+   "it": "Apia"
+  },
+  {
+   "pt": "Oceania",
+   "en": "Oceania",
+   "es": "Oceanía",
+   "fr": "Océanie",
+   "de": "Ozeanien",
+   "ja": "オセアニア",
+   "ko": "오세아니아",
+   "it": "Oceania"
+  }
+ ],
+ "sm": [
+  {
+   "pt": "San Marino",
+   "en": "San Marino",
+   "es": "San Marino",
+   "fr": "Saint-Marin",
+   "de": "San Marino",
+   "ja": "サンマリノ",
+   "ko": "산마리노",
+   "it": "San Marino"
+  },
+  {
+   "pt": "San Marino",
+   "en": "City of San Marino",
+   "es": "San Marino",
+   "fr": "Saint-Marin",
+   "de": "San Marino",
+   "ja": "サンマリノ",
+   "ko": "산마리노",
+   "it": "Città di San Marino"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "sa": [
+  {
+   "pt": "Arábia Saudita",
+   "en": "Saudi Arabia",
+   "es": "Arabia Saudita",
+   "fr": "Arabie saoudite",
+   "de": "Saudi-Arabien",
+   "ja": "サウジアラビア",
+   "ko": "사우디아라비아",
+   "it": "Arabia Saudita"
+  },
+  {
+   "pt": "Riad",
+   "en": "Riyadh",
+   "es": "Riad",
+   "fr": "Riyad",
+   "de": "Riad",
+   "ja": "リヤド",
+   "ko": "리야드",
+   "it": "Riad"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "sn": [
+  {
+   "pt": "Senegal",
+   "en": "Senegal",
+   "es": "Senegal",
+   "fr": "Sénégal",
+   "de": "Senegal",
+   "ja": "セネガル",
+   "ko": "세네갈",
+   "it": "Senegal"
+  },
+  {
+   "pt": "Dacar",
+   "en": "Dakar",
+   "es": "Dakar",
+   "fr": "Dakar",
+   "de": "Dakar",
+   "ja": "ダカール",
+   "ko": "다카르",
+   "it": "Dakar"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "rs": [
+  {
+   "pt": "Sérvia",
+   "en": "Serbia",
+   "es": "Serbia",
+   "fr": "Serbie",
+   "de": "Serbien",
+   "ja": "セルビア",
+   "ko": "세르비아",
+   "it": "Serbia"
+  },
+  {
+   "pt": "Belgrado",
+   "en": "Belgrade",
+   "es": "Belgrado",
+   "fr": "Belgrade",
+   "de": "Belgrad",
+   "ja": "ベオグラード",
+   "ko": "베오그라드",
+   "it": "Belgrado"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "sc": [
+  {
+   "pt": "Seicheles",
+   "en": "Seychelles",
+   "es": "Seychelles",
+   "fr": "Seychelles",
+   "de": "Seychellen",
+   "ja": "セーシェル",
+   "ko": "세이셸",
+   "it": "Seychelles"
+  },
+  {
+   "pt": "Victoria",
+   "en": "Victoria",
+   "es": "Victoria",
+   "fr": "Victoria",
+   "de": "Victoria",
+   "ja": "ビクトリア",
+   "ko": "빅토리아",
+   "it": "Victoria"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "sl": [
+  {
+   "pt": "Serra Leoa",
+   "en": "Sierra Leone",
+   "es": "Sierra Leona",
+   "fr": "Sierra Leone",
+   "de": "Sierra Leone",
+   "ja": "シエラレオネ",
+   "ko": "시에라리온",
+   "it": "Sierra Leone"
+  },
+  {
+   "pt": "Freetown",
+   "en": "Freetown",
+   "es": "Freetown",
+   "fr": "Freetown",
+   "de": "Freetown",
+   "ja": "フリータウン",
+   "ko": "프리타운",
+   "it": "Freetown"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "sg": [
+  {
+   "pt": "Singapura",
+   "en": "Singapore",
+   "es": "Singapur",
+   "fr": "Singapour",
+   "de": "Singapur",
+   "ja": "シンガポール",
+   "ko": "싱가포르",
+   "it": "Singapore"
+  },
+  {
+   "pt": "Singapura",
+   "en": "Singapore",
+   "es": "Singapur",
+   "fr": "Singapour",
+   "de": "Singapur",
+   "ja": "シンガポール",
+   "ko": "싱가포르",
+   "it": "Singapore"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "sk": [
+  {
+   "pt": "Eslováquia",
+   "en": "Slovakia",
+   "es": "Eslovaquia",
+   "fr": "Slovaquie",
+   "de": "Slowakei",
+   "ja": "スロバキア",
+   "ko": "슬로바키아",
+   "it": "Slovacchia"
+  },
+  {
+   "pt": "Bratislava",
+   "en": "Bratislava",
+   "es": "Bratislava",
+   "fr": "Bratislava",
+   "de": "Bratislava",
+   "ja": "ブラチスラバ",
+   "ko": "브라티슬라바",
+   "it": "Bratislava"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "si": [
+  {
+   "pt": "Eslovênia",
+   "en": "Slovenia",
+   "es": "Eslovenia",
+   "fr": "Slovénie",
+   "de": "Slowenien",
+   "ja": "スロベニア",
+   "ko": "슬로베니아",
+   "it": "Slovenia"
+  },
+  {
+   "pt": "Liubliana",
+   "en": "Ljubljana",
+   "es": "Liubliana",
+   "fr": "Ljubljana",
+   "de": "Ljubljana",
+   "ja": "リュブリャナ",
+   "ko": "류블랴나",
+   "it": "Lubiana"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "sb": [
+  {
+   "pt": "Ilhas Salomão",
+   "en": "Solomon Islands",
+   "es": "Islas Salomón",
+   "fr": "Îles Salomon",
+   "de": "Salomonen",
+   "ja": "ソロモン諸島",
+   "ko": "솔로몬 제도",
+   "it": "Isole Salomone"
+  },
+  {
+   "pt": "Honiara",
+   "en": "Honiara",
+   "es": "Honiara",
+   "fr": "Honiara",
+   "de": "Honiara",
+   "ja": "ホニアラ",
+   "ko": "호니아라",
+   "it": "Honiara"
+  },
+  {
+   "pt": "Oceania",
+   "en": "Oceania",
+   "es": "Oceanía",
+   "fr": "Océanie",
+   "de": "Ozeanien",
+   "ja": "オセアニア",
+   "ko": "오세아니아",
+   "it": "Oceania"
+  }
+ ],
+ "so": [
+  {
+   "pt": "Somália",
+   "en": "Somalia",
+   "es": "Somalia",
+   "fr": "Somalie",
+   "de": "Somalia",
+   "ja": "ソマリア",
+   "ko": "소말리아",
+   "it": "Somalia"
+  },
+  {
+   "pt": "Mogadíscio",
+   "en": "Mogadishu",
+   "es": "Mogadiscio",
+   "fr": "Mogadiscio",
+   "de": "Mogadischu",
+   "ja": "モガディシュ",
+   "ko": "모가디슈",
+   "it": "Mogadiscio"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "za": [
+  {
+   "pt": "África do Sul",
+   "en": "South Africa",
+   "es": "Sudáfrica",
+   "fr": "Afrique du Sud",
+   "de": "Südafrika",
+   "ja": "南アフリカ",
+   "ko": "남아프리카 공화국",
+   "it": "Sudafrica"
+  },
+  {
+   "pt": "Pretória",
+   "en": "Pretoria",
+   "es": "Pretoria",
+   "fr": "Pretoria",
+   "de": "Pretoria",
+   "ja": "プレトリア",
+   "ko": "프리토리아",
+   "it": "Pretoria"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "kr": [
+  {
+   "pt": "Coreia do Sul",
+   "en": "South Korea",
+   "es": "Corea del Sur",
+   "fr": "Corée du Sud",
+   "de": "Südkorea",
+   "ja": "韓国",
+   "ko": "대한민국",
+   "it": "Corea del Sud"
+  },
+  {
+   "pt": "Seul",
+   "en": "Seoul",
+   "es": "Seúl",
+   "fr": "Séoul",
+   "de": "Seoul",
+   "ja": "ソウル",
+   "ko": "서울",
+   "it": "Seul"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "ss": [
+  {
+   "pt": "Sudão do Sul",
+   "en": "South Sudan",
+   "es": "Sudán del Sur",
+   "fr": "Soudan du Sud",
+   "de": "Südsudan",
+   "ja": "南スーダン",
+   "ko": "남수단",
+   "it": "Sudan del Sud"
+  },
+  {
+   "pt": "Juba",
+   "en": "Juba",
+   "es": "Yuba",
+   "fr": "Djouba",
+   "de": "Juba",
+   "ja": "ジュバ",
+   "ko": "주바",
+   "it": "Giuba"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "es": [
+  {
+   "pt": "Espanha",
+   "en": "Spain",
+   "es": "España",
+   "fr": "Espagne",
+   "de": "Spanien",
+   "ja": "スペイン",
+   "ko": "스페인",
+   "it": "Spagna"
+  },
+  {
+   "pt": "Madri",
+   "en": "Madrid",
+   "es": "Madrid",
+   "fr": "Madrid",
+   "de": "Madrid",
+   "ja": "マドリード",
+   "ko": "마드리드",
+   "it": "Madrid"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "lk": [
+  {
+   "pt": "Sri Lanka",
+   "en": "Sri Lanka",
+   "es": "Sri Lanka",
+   "fr": "Sri Lanka",
+   "de": "Sri Lanka",
+   "ja": "スリランカ",
+   "ko": "스리랑카",
+   "it": "Sri Lanka"
+  },
+  {
+   "pt": "Sri Jayawardenepura Kotte",
+   "en": "Sri Jayawardenepura Kotte",
+   "es": "Sri Jayawardenepura Kotte",
+   "fr": "Sri Jayawardenepura Kotte",
+   "de": "Sri Jayawardenepura Kotte",
+   "ja": "スリジャヤワルダナプラコッテ",
+   "ko": "스리자야와르데네푸라코테",
+   "it": "Sri Jayawardenepura Kotte"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "sd": [
+  {
+   "pt": "Sudão",
+   "en": "Sudan",
+   "es": "Sudán",
+   "fr": "Soudan",
+   "de": "Sudan",
+   "ja": "スーダン",
+   "ko": "수단",
+   "it": "Sudan"
+  },
+  {
+   "pt": "Cartum",
+   "en": "Khartoum",
+   "es": "Jartum",
+   "fr": "Khartoum",
+   "de": "Khartum",
+   "ja": "ハルツーム",
+   "ko": "하르툼",
+   "it": "Khartum"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "sr": [
+  {
+   "pt": "Suriname",
+   "en": "Suriname",
+   "es": "Surinam",
+   "fr": "Suriname",
+   "de": "Suriname",
+   "ja": "スリナム",
+   "ko": "수리남",
+   "it": "Suriname"
+  },
+  {
+   "pt": "Paramaribo",
+   "en": "Paramaribo",
+   "es": "Paramaribo",
+   "fr": "Paramaribo",
+   "de": "Paramaribo",
+   "ja": "パラマリボ",
+   "ko": "파라마리보",
+   "it": "Paramaribo"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "se": [
+  {
+   "pt": "Suécia",
+   "en": "Sweden",
+   "es": "Suecia",
+   "fr": "Suède",
+   "de": "Schweden",
+   "ja": "スウェーデン",
+   "ko": "스웨덴",
+   "it": "Svezia"
+  },
+  {
+   "pt": "Estocolmo",
+   "en": "Stockholm",
+   "es": "Estocolmo",
+   "fr": "Stockholm",
+   "de": "Stockholm",
+   "ja": "ストックホルム",
+   "ko": "스톡홀름",
+   "it": "Stoccolma"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "ch": [
+  {
+   "pt": "Suíça",
+   "en": "Switzerland",
+   "es": "Suiza",
+   "fr": "Suisse",
+   "de": "Schweiz",
+   "ja": "スイス",
+   "ko": "스위스",
+   "it": "Svizzera"
+  },
+  {
+   "pt": "Berna",
+   "en": "Bern",
+   "es": "Berna",
+   "fr": "Berne",
+   "de": "Bern",
+   "ja": "ベルン",
+   "ko": "베른",
+   "it": "Berna"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "sy": [
+  {
+   "pt": "Síria",
+   "en": "Syria",
+   "es": "Siria",
+   "fr": "Syrie",
+   "de": "Syrien",
+   "ja": "シリア",
+   "ko": "시리아",
+   "it": "Siria"
+  },
+  {
+   "pt": "Damasco",
+   "en": "Damascus",
+   "es": "Damasco",
+   "fr": "Damas",
+   "de": "Damaskus",
+   "ja": "ダマスカス",
+   "ko": "다마스쿠스",
+   "it": "Damasco"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "st": [
+  {
+   "pt": "São Tomé e Príncipe",
+   "en": "São Tomé and Príncipe",
+   "es": "Santo Tomé y Príncipe",
+   "fr": "Sao Tomé-et-Principe",
+   "de": "São Tomé und Príncipe",
+   "ja": "サントメ・プリンシペ",
+   "ko": "상투메 프린시페",
+   "it": "São Tomé e Príncipe"
+  },
+  {
+   "pt": "São Tomé",
+   "en": "São Tomé",
+   "es": "Santo Tomé",
+   "fr": "Sao Tomé",
+   "de": "São Tomé",
+   "ja": "サントメ",
+   "ko": "상투메",
+   "it": "São Tomé"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "tw": [
+  {
+   "pt": "Taiwan",
+   "en": "Taiwan",
+   "es": "Taiwán",
+   "fr": "Taïwan",
+   "de": "Taiwan",
+   "ja": "台湾",
+   "ko": "타이완",
+   "it": "Taiwan"
+  },
+  {
+   "pt": "Taipé",
+   "en": "Taipei",
+   "es": "Taipéi",
+   "fr": "Taipei",
+   "de": "Taipeh",
+   "ja": "台北",
+   "ko": "타이베이",
+   "it": "Taipei"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "tj": [
+  {
+   "pt": "Tajiquistão",
+   "en": "Tajikistan",
+   "es": "Tayikistán",
+   "fr": "Tadjikistan",
+   "de": "Tadschikistan",
+   "ja": "タジキスタン",
+   "ko": "타지키스탄",
+   "it": "Tagikistan"
+  },
+  {
+   "pt": "Duchambé",
+   "en": "Dushanbe",
+   "es": "Dusambé",
+   "fr": "Douchanbé",
+   "de": "Duschanbe",
+   "ja": "ドゥシャンベ",
+   "ko": "두샨베",
+   "it": "Dushanbe"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "tz": [
+  {
+   "pt": "Tanzânia",
+   "en": "Tanzania",
+   "es": "Tanzania",
+   "fr": "Tanzanie",
+   "de": "Tansania",
+   "ja": "タンザニア",
+   "ko": "탄자니아",
+   "it": "Tanzania"
+  },
+  {
+   "pt": "Dodoma",
+   "en": "Dodoma",
+   "es": "Dodoma",
+   "fr": "Dodoma",
+   "de": "Dodoma",
+   "ja": "ドドマ",
+   "ko": "도도마",
+   "it": "Dodoma"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "th": [
+  {
+   "pt": "Tailândia",
+   "en": "Thailand",
+   "es": "Tailandia",
+   "fr": "Thaïlande",
+   "de": "Thailand",
+   "ja": "タイ",
+   "ko": "태국",
+   "it": "Thailandia"
+  },
+  {
+   "pt": "Bangkok",
+   "en": "Bangkok",
+   "es": "Bangkok",
+   "fr": "Bangkok",
+   "de": "Bangkok",
+   "ja": "バンコク",
+   "ko": "방콕",
+   "it": "Bangkok"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "tl": [
+  {
+   "pt": "Timor-Leste",
+   "en": "Timor-Leste",
+   "es": "Timor Oriental",
+   "fr": "Timor oriental",
+   "de": "Timor-Leste",
+   "ja": "東ティモール",
+   "ko": "동티모르",
+   "it": "Timor Est"
+  },
+  {
+   "pt": "Díli",
+   "en": "Dili",
+   "es": "Dili",
+   "fr": "Dili",
+   "de": "Dili",
+   "ja": "ディリ",
+   "ko": "딜리",
+   "it": "Dili"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "tg": [
+  {
+   "pt": "Togo",
+   "en": "Togo",
+   "es": "Togo",
+   "fr": "Togo",
+   "de": "Togo",
+   "ja": "トーゴ",
+   "ko": "토고",
+   "it": "Togo"
+  },
+  {
+   "pt": "Lomé",
+   "en": "Lomé",
+   "es": "Lomé",
+   "fr": "Lomé",
+   "de": "Lomé",
+   "ja": "ロメ",
+   "ko": "로메",
+   "it": "Lomé"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "to": [
+  {
+   "pt": "Tonga",
+   "en": "Tonga",
+   "es": "Tonga",
+   "fr": "Tonga",
+   "de": "Tonga",
+   "ja": "トンガ",
+   "ko": "통가",
+   "it": "Tonga"
+  },
+  {
+   "pt": "Nuku'alofa",
+   "en": "Nuku'alofa",
+   "es": "Nukualofa",
+   "fr": "Nuku'alofa",
+   "de": "Nuku'alofa",
+   "ja": "ヌクアロファ",
+   "ko": "누쿠알로파",
+   "it": "Nuku'alofa"
+  },
+  {
+   "pt": "Oceania",
+   "en": "Oceania",
+   "es": "Oceanía",
+   "fr": "Océanie",
+   "de": "Ozeanien",
+   "ja": "オセアニア",
+   "ko": "오세아니아",
+   "it": "Oceania"
+  }
+ ],
+ "tt": [
+  {
+   "pt": "Trinidade e Tobago",
+   "en": "Trinidad and Tobago",
+   "es": "Trinidad y Tobago",
+   "fr": "Trinité-et-Tobago",
+   "de": "Trinidad und Tobago",
+   "ja": "トリニダード・トバゴ",
+   "ko": "트리니다드 토바고",
+   "it": "Trinidad e Tobago"
+  },
+  {
+   "pt": "Port of Spain",
+   "en": "Port of Spain",
+   "es": "Puerto España",
+   "fr": "Port-d'Espagne",
+   "de": "Port of Spain",
+   "ja": "ポートオブスペイン",
+   "ko": "포트오브스페인",
+   "it": "Port of Spain"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "tn": [
+  {
+   "pt": "Tunísia",
+   "en": "Tunisia",
+   "es": "Túnez",
+   "fr": "Tunisie",
+   "de": "Tunesien",
+   "ja": "チュニジア",
+   "ko": "튀니지",
+   "it": "Tunisia"
+  },
+  {
+   "pt": "Túnis",
+   "en": "Tunis",
+   "es": "Túnez",
+   "fr": "Tunis",
+   "de": "Tunis",
+   "ja": "チュニス",
+   "ko": "튀니스",
+   "it": "Tunisi"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "tm": [
+  {
+   "pt": "Turcomenistão",
+   "en": "Turkmenistan",
+   "es": "Turkmenistán",
+   "fr": "Turkménistan",
+   "de": "Turkmenistan",
+   "ja": "トルクメニスタン",
+   "ko": "투르크메니스탄",
+   "it": "Turkmenistan"
+  },
+  {
+   "pt": "Asgabate",
+   "en": "Ashgabat",
+   "es": "Asjabad",
+   "fr": "Achgabat",
+   "de": "Aschgabat",
+   "ja": "アシガバット",
+   "ko": "아시가바트",
+   "it": "Ashgabat"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "tv": [
+  {
+   "pt": "Tuvalu",
+   "en": "Tuvalu",
+   "es": "Tuvalu",
+   "fr": "Tuvalu",
+   "de": "Tuvalu",
+   "ja": "ツバル",
+   "ko": "투발루",
+   "it": "Tuvalu"
+  },
+  {
+   "pt": "Funafuti",
+   "en": "Funafuti",
+   "es": "Funafuti",
+   "fr": "Funafuti",
+   "de": "Funafuti",
+   "ja": "フナフティ",
+   "ko": "푸나푸티",
+   "it": "Funafuti"
+  },
+  {
+   "pt": "Oceania",
+   "en": "Oceania",
+   "es": "Oceanía",
+   "fr": "Océanie",
+   "de": "Ozeanien",
+   "ja": "オセアニア",
+   "ko": "오세아니아",
+   "it": "Oceania"
+  }
+ ],
+ "tr": [
+  {
+   "pt": "Turquia",
+   "en": "Türkiye",
+   "es": "Turquía",
+   "fr": "Turquie",
+   "de": "Türkei",
+   "ja": "トルコ",
+   "ko": "튀르키예",
+   "it": "Turchia"
+  },
+  {
+   "pt": "Ancara",
+   "en": "Ankara",
+   "es": "Ankara",
+   "fr": "Ankara",
+   "de": "Ankara",
+   "ja": "アンカラ",
+   "ko": "앙카라",
+   "it": "Ankara"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "ug": [
+  {
+   "pt": "Uganda",
+   "en": "Uganda",
+   "es": "Uganda",
+   "fr": "Ouganda",
+   "de": "Uganda",
+   "ja": "ウガンダ",
+   "ko": "우간다",
+   "it": "Uganda"
+  },
+  {
+   "pt": "Kampala",
+   "en": "Kampala",
+   "es": "Kampala",
+   "fr": "Kampala",
+   "de": "Kampala",
+   "ja": "カンパラ",
+   "ko": "캄팔라",
+   "it": "Kampala"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "ua": [
+  {
+   "pt": "Ucrânia",
+   "en": "Ukraine",
+   "es": "Ucrania",
+   "fr": "Ukraine",
+   "de": "Ukraine",
+   "ja": "ウクライナ",
+   "ko": "우크라이나",
+   "it": "Ucraina"
+  },
+  {
+   "pt": "Kiev",
+   "en": "Kyiv",
+   "es": "Kiev",
+   "fr": "Kiev",
+   "de": "Kiew",
+   "ja": "キーウ",
+   "ko": "키이우",
+   "it": "Kiev"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "ae": [
+  {
+   "pt": "Emirados Árabes Unidos",
+   "en": "United Arab Emirates",
+   "es": "Emiratos Árabes Unidos",
+   "fr": "Émirats arabes unis",
+   "de": "Vereinigte Arabische Emirate",
+   "ja": "アラブ首長国連邦",
+   "ko": "아랍에미리트",
+   "it": "Emirati Arabi Uniti"
+  },
+  {
+   "pt": "Abu Dhabi",
+   "en": "Abu Dhabi",
+   "es": "Abu Dabi",
+   "fr": "Abou Dabi",
+   "de": "Abu Dhabi",
+   "ja": "アブダビ",
+   "ko": "아부다비",
+   "it": "Abu Dhabi"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "gb": [
+  {
+   "pt": "Reino Unido",
+   "en": "United Kingdom",
+   "es": "Reino Unido",
+   "fr": "Royaume-Uni",
+   "de": "Vereinigtes Königreich",
+   "ja": "イギリス",
+   "ko": "영국",
+   "it": "Regno Unito"
+  },
+  {
+   "pt": "Londres",
+   "en": "London",
+   "es": "Londres",
+   "fr": "Londres",
+   "de": "London",
+   "ja": "ロンドン",
+   "ko": "런던",
+   "it": "Londra"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "us": [
+  {
+   "pt": "Estados Unidos",
+   "en": "United States",
+   "es": "Estados Unidos",
+   "fr": "États-Unis",
+   "de": "Vereinigte Staaten",
+   "ja": "アメリカ",
+   "ko": "미국",
+   "it": "Stati Uniti"
+  },
+  {
+   "pt": "Washington, D.C.",
+   "en": "Washington D.C.",
+   "es": "Washington D. C.",
+   "fr": "Washington, D.C.",
+   "de": "Washington, D.C.",
+   "ja": "ワシントンD.C.",
+   "ko": "워싱턴 D.C.",
+   "it": "Washington D.C."
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "uy": [
+  {
+   "pt": "Uruguai",
+   "en": "Uruguay",
+   "es": "Uruguay",
+   "fr": "Uruguay",
+   "de": "Uruguay",
+   "ja": "ウルグアイ",
+   "ko": "우루과이",
+   "it": "Uruguay"
+  },
+  {
+   "pt": "Montevidéu",
+   "en": "Montevideo",
+   "es": "Montevideo",
+   "fr": "Montevideo",
+   "de": "Montevideo",
+   "ja": "モンテビデオ",
+   "ko": "몬테비데오",
+   "it": "Montevideo"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "uz": [
+  {
+   "pt": "Uzbequistão",
+   "en": "Uzbekistan",
+   "es": "Uzbekistán",
+   "fr": "Ouzbékistan",
+   "de": "Usbekistan",
+   "ja": "ウズベキスタン",
+   "ko": "우즈베키스탄",
+   "it": "Uzbekistan"
+  },
+  {
+   "pt": "Tashkent",
+   "en": "Tashkent",
+   "es": "Taskent",
+   "fr": "Tachkent",
+   "de": "Taschkent",
+   "ja": "タシケント",
+   "ko": "타슈켄트",
+   "it": "Tashkent"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "vu": [
+  {
+   "pt": "Vanuatu",
+   "en": "Vanuatu",
+   "es": "Vanuatu",
+   "fr": "Vanuatu",
+   "de": "Vanuatu",
+   "ja": "バヌアツ",
+   "ko": "바누아투",
+   "it": "Vanuatu"
+  },
+  {
+   "pt": "Port Vila",
+   "en": "Port Vila",
+   "es": "Port Vila",
+   "fr": "Port-Vila",
+   "de": "Port Vila",
+   "ja": "ポートビラ",
+   "ko": "포트빌라",
+   "it": "Port Vila"
+  },
+  {
+   "pt": "Oceania",
+   "en": "Oceania",
+   "es": "Oceanía",
+   "fr": "Océanie",
+   "de": "Ozeanien",
+   "ja": "オセアニア",
+   "ko": "오세아니아",
+   "it": "Oceania"
+  }
+ ],
+ "va": [
+  {
+   "pt": "Vaticano",
+   "en": "Vatican City",
+   "es": "Ciudad del Vaticano",
+   "fr": "Vatican",
+   "de": "Vatikanstadt",
+   "ja": "バチカン",
+   "ko": "바티칸 시국",
+   "it": "Città del Vaticano"
+  },
+  {
+   "pt": "Vaticano",
+   "en": "Vatican City",
+   "es": "Ciudad del Vaticano",
+   "fr": "Vatican",
+   "de": "Vatikanstadt",
+   "ja": "バチカン",
+   "ko": "바티칸",
+   "it": "Città del Vaticano"
+  },
+  {
+   "pt": "Europa",
+   "en": "Europe",
+   "es": "Europa",
+   "fr": "Europe",
+   "de": "Europa",
+   "ja": "ヨーロッパ",
+   "ko": "유럽",
+   "it": "Europa"
+  }
+ ],
+ "ve": [
+  {
+   "pt": "Venezuela",
+   "en": "Venezuela",
+   "es": "Venezuela",
+   "fr": "Venezuela",
+   "de": "Venezuela",
+   "ja": "ベネズエラ",
+   "ko": "베네수엘라",
+   "it": "Venezuela"
+  },
+  {
+   "pt": "Caracas",
+   "en": "Caracas",
+   "es": "Caracas",
+   "fr": "Caracas",
+   "de": "Caracas",
+   "ja": "カラカス",
+   "ko": "카라카스",
+   "it": "Caracas"
+  },
+  {
+   "pt": "América",
+   "en": "Americas",
+   "es": "América",
+   "fr": "Amérique",
+   "de": "Amerika",
+   "ja": "アメリカ",
+   "ko": "아메리카",
+   "it": "America"
+  }
+ ],
+ "vn": [
+  {
+   "pt": "Vietnã",
+   "en": "Vietnam",
+   "es": "Vietnam",
+   "fr": "Vietnam",
+   "de": "Vietnam",
+   "ja": "ベトナム",
+   "ko": "베트남",
+   "it": "Vietnam"
+  },
+  {
+   "pt": "Hanói",
+   "en": "Hanoi",
+   "es": "Hanói",
+   "fr": "Hanoï",
+   "de": "Hanoi",
+   "ja": "ハノイ",
+   "ko": "하노이",
+   "it": "Hanoi"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "ye": [
+  {
+   "pt": "Iêmen",
+   "en": "Yemen",
+   "es": "Yemen",
+   "fr": "Yémen",
+   "de": "Jemen",
+   "ja": "イエメン",
+   "ko": "예멘",
+   "it": "Yemen"
+  },
+  {
+   "pt": "Sanaa",
+   "en": "Sana'a",
+   "es": "Saná",
+   "fr": "Sanaa",
+   "de": "Sanaa",
+   "ja": "サヌア",
+   "ko": "사나",
+   "it": "Sana'a"
+  },
+  {
+   "pt": "Ásia",
+   "en": "Asia",
+   "es": "Asia",
+   "fr": "Asie",
+   "de": "Asien",
+   "ja": "アジア",
+   "ko": "아시아",
+   "it": "Asia"
+  }
+ ],
+ "zm": [
+  {
+   "pt": "Zâmbia",
+   "en": "Zambia",
+   "es": "Zambia",
+   "fr": "Zambie",
+   "de": "Sambia",
+   "ja": "ザンビア",
+   "ko": "잠비아",
+   "it": "Zambia"
+  },
+  {
+   "pt": "Lusaka",
+   "en": "Lusaka",
+   "es": "Lusaka",
+   "fr": "Lusaka",
+   "de": "Lusaka",
+   "ja": "ルサカ",
+   "ko": "루사카",
+   "it": "Lusaka"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ],
+ "zw": [
+  {
+   "pt": "Zimbábue",
+   "en": "Zimbabwe",
+   "es": "Zimbabue",
+   "fr": "Zimbabwe",
+   "de": "Simbabwe",
+   "ja": "ジンバブエ",
+   "ko": "짐바브웨",
+   "it": "Zimbabwe"
+  },
+  {
+   "pt": "Harare",
+   "en": "Harare",
+   "es": "Harare",
+   "fr": "Harare",
+   "de": "Harare",
+   "ja": "ハラレ",
+   "ko": "하라레",
+   "it": "Harare"
+  },
+  {
+   "pt": "África",
+   "en": "Africa",
+   "es": "África",
+   "fr": "Afrique",
+   "de": "Afrika",
+   "ja": "アフリカ",
+   "ko": "아프리카",
+   "it": "Africa"
+  }
+ ]
+}
