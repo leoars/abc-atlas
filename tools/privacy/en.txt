@@ -1,0 +1,13 @@
+Privacy policy
+Updated December 14, 2026. Applies to ABC Atlas on iPhone, iPad and Android.
+Children and families
+ABC Atlas has no account of its own, ads, tracking or third-party analytics. It does not use the advertising ID, location, camera, microphone, contacts or photos. The map works offline and speech uses the device’s voices. We do not receive children’s profiles or progress on our servers.
+Saved data
+The device stores an optional name or nickname, country, preferences, progress, records, flag album and trophies. If enabled, iCloud may sync progress and Android backup may copy it to your Google Account. We cannot access these copies. Delete the app to remove local data. Manage copies separately in iCloud or Google backup settings.
+Optional world ranking
+The ranking is off by default. Only an adult can enable it in Options after answering a question. Everything else works without it. When enabled, the app may send scores (correct answers and time) and achievements to Apple Game Center or Google Play Games. The service uses the account ID and may display its nickname instead of the name entered in the app. Google may also receive diagnostics. We do not receive this data.
+Turn off the ranking in Options to stop further submissions. Manage your profile and previous results in Game Center or Google Play Games.
+Optional purchase
+A single purchase unlocks all content after a question for adults. Apple or Google processes payment. The app checks the purchase with the store. We do not receive your name, email or payment details through the purchase.
+Support and changes
+If you contact us, we use your email address and message only to reply. We will post changes on this page with the update date.

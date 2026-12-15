@@ -50,7 +50,7 @@ def build(domain, rows, paths, store):
 <body>
 <header><a class="brand" href="{base}"><img src="/assets/icon.png" width="46" height="46" alt="">ABC Atlas</a><a class="back" href="{base}atlas/">{directory}</a></header>
 <main><div class="atlas">{content}</div></main>
-<footer><nav>{languages}</nav><nav><a href="/support.html">{rest[9]}</a><a href="/privacy.html">{rest[10]}</a></nav></footer>
+<footer><nav>{languages}</nav><nav><a href="/support.html">{rest[9]}</a><a href="{base}privacy.html">{rest[10]}</a></nav></footer>
 </body></html>'''
             dest = Path(path)
             dest.mkdir(parents=True,exist_ok=True)

@@ -1,0 +1,13 @@
+Datenschutzerklärung
+Stand 14. Dezember 2026. Gilt für ABC Atlas auf iPhone, iPad und Android.
+Kinder und Familien
+ABC Atlas hat keine eigene Registrierung, Werbung, Tracking- oder Analysedienste Dritter. Die App nutzt weder Werbe-ID noch Standort, Kamera, Mikrofon, Kontakte oder Fotos. Die Karte funktioniert offline und die Stimmen kommen vom Gerät. Unsere Server erhalten keine Profile oder Spielfortschritte von Kindern.
+Gespeicherte Daten
+Das Gerät speichert den freiwillig eingegebenen Namen oder Spitznamen, Land, Einstellungen, Fortschritt, Rekorde, Album und Trophäen. Falls aktiviert, kann iCloud den Fortschritt synchronisieren und die Android-Sicherung ihn ins Google-Konto kopieren. Wir haben keinen Zugriff darauf. Das Löschen der App entfernt lokale Daten. Kopien lassen sich separat in den Einstellungen für iCloud oder die Google-Sicherung verwalten.
+Freiwillige Weltrangliste
+Die Rangliste ist zunächst ausgeschaltet. Nur Erwachsene können sie nach einer Frage in den Optionen aktivieren. Alles andere funktioniert ohne sie. Bei aktiver Rangliste kann die App Punkte (richtige Antworten und Zeit) und Erfolge an Apples Game Center oder Google Play Spiele senden. Der Dienst nutzt die Konto-ID und kann den dortigen Spitznamen anstelle des in der App eingegebenen Namens anzeigen. Google kann auch Diagnosedaten erhalten. Wir erhalten diese Daten nicht.
+Zum Beenden der Übertragung die Rangliste in den Optionen ausschalten. Profil und frühere Ergebnisse lassen sich in Game Center oder Google Play Spiele verwalten.
+Freiwilliger Kauf
+Ein einmaliger Kauf schaltet nach einer Frage für Erwachsene alle Inhalte frei. Apple oder Google verarbeitet die Zahlung. Die App prüft den Kauf beim Store. Wir erhalten dabei weder Namen noch E-Mail-Adresse oder Zahlungsdaten.
+Support und Änderungen
+Wir verwenden Ihre E-Mail-Adresse und Ihre Nachricht nur zur Beantwortung Ihrer Anfrage. Änderungen veröffentlichen wir hier mit Datum.

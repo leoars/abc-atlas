@@ -1,0 +1,13 @@
+Politique de confidentialité
+Mise à jour le 14 décembre 2026. Cette politique concerne ABC Atlas sur iPhone, iPad et Android.
+Enfants et familles
+ABC Atlas ne propose ni compte propre, ni publicité, ni suivi, ni analyse tierce. L’app n’utilise pas l’identifiant publicitaire, la localisation, la caméra, le micro, les contacts ou les photos. La carte fonctionne hors ligne et les voix sont celles de l’appareil. Nos serveurs ne reçoivent ni les profils ni la progression des enfants.
+Données enregistrées
+L’appareil conserve le nom ou pseudo facultatif, le pays, les préférences, la progression, les records, l’album et les trophées. Si ces options sont activées, iCloud peut synchroniser la progression et la sauvegarde Android peut la copier dans votre compte Google. Nous n’avons pas accès à ces copies. Supprimez l’app pour effacer les données locales. Gérez les copies séparément dans les réglages iCloud ou de sauvegarde Google.
+Classement mondial facultatif
+Le classement est désactivé par défaut. Seul un adulte peut l’activer dans Options après avoir répondu à une question. Le reste fonctionne sans lui. Une fois activé, l’app peut envoyer les scores (bonnes réponses et temps) et les succès à Game Center d’Apple ou à Google Play Jeux. Le service utilise l’identifiant du compte et peut afficher son pseudo plutôt que le nom saisi dans l’app. Google peut aussi recevoir des diagnostics. Nous ne recevons pas ces données.
+Désactivez le classement dans Options pour arrêter les envois. Gérez votre profil et les résultats précédents dans Game Center ou Google Play Jeux.
+Achat facultatif
+Un achat unique débloque tout le contenu après une question destinée aux adultes. Apple ou Google traite le paiement. L’app vérifie l’achat auprès de la boutique. Nous ne recevons ni nom, ni adresse électronique, ni données de paiement lors de l’achat.
+Assistance et modifications
+Si vous nous écrivez, votre adresse et votre message servent uniquement à vous répondre. Nous publierons ici les modifications avec leur date.

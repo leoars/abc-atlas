@@ -1,0 +1,13 @@
+Política de privacidade
+Atualizada em 14 de dezembro de 2026. Aplica-se ao ABC Atlas para iPhone, iPad e Android.
+Crianças e famílias
+O ABC Atlas funciona sem cadastro próprio, anúncios, rastreamento ou ferramentas de análise de terceiros. Não usa o identificador de publicidade, localização, câmera, microfone, contatos ou fotos. O mapa funciona offline e as vozes são do aparelho. Não recebemos os perfis nem o progresso das crianças em servidores nossos.
+O que fica salvo
+O aparelho guarda o nome ou apelido opcional, país, preferências, progresso, recordes, álbum e troféus. Se habilitados, o iCloud pode sincronizar o progresso e o backup do Android pode copiá-lo para a Conta do Google. Não temos acesso a essas cópias. Exclua o app para remover os dados locais. Gerencie as cópias separadamente nos ajustes do iCloud ou do backup do Google.
+Ranking opcional
+O ranking começa desligado. Só um adulto pode ativá-lo em Opções após responder a uma pergunta. O restante funciona sem ele. Quando ativo, o app pode enviar pontuação (acertos e tempo) e conquistas ao Game Center da Apple ou ao Google Play Games. O serviço usa o identificador da conta e pode mostrar o apelido usado nele, em vez do nome digitado no app. O Google também pode receber diagnósticos. Não recebemos esses dados.
+Desative o ranking em Opções para interromper novos envios. Para gerenciar o perfil e os resultados já enviados, use o Game Center ou o Google Play Games.
+Compra opcional
+Uma única compra libera todo o conteúdo após uma pergunta para adultos. A Apple ou o Google processa o pagamento. O app verifica a compra com a loja. Não recebemos seu nome, e-mail ou dados de pagamento pela compra.
+Suporte e alterações
+Se você escrever, usaremos seu e-mail e sua mensagem apenas para responder. Publicaremos mudanças nesta página com a data da atualização.

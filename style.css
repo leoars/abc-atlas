@@ -22,3 +22,4 @@ ul { padding-left: 22px; }
 a { color: inherit; }
 .tag { display: inline-block; background: var(--sea); color: #2C2C2A; border: 2px solid var(--ink); border-radius: 999px; padding: 1px 12px; font-size: 14px; font-weight: 700; }
 .small { font-size: 14px; opacity: 0.8; }
+main > nav { margin-bottom: 18px; line-height: 2.3; } main > nav a { margin: 0 4px; } section { overflow-wrap: anywhere; }

@@ -4,6 +4,7 @@ import json
 from html import escape
 import os
 import countries as atlas_pages
+import policy
 
 root = Path(__file__).resolve().parent.parent
 os.chdir(root)
@@ -55,11 +56,12 @@ for row in rows:
 </article></section>
 <section class="show"><h2>{about}</h2><p>{benefits}</p><div class="shots">{shots}</div><p>{offer}</p>{cta}</section>
 </main>
-<footer><nav>{links}</nav><nav><a href="{prefix}support.html">{support}</a><a href="{prefix}privacy.html">{privacy}</a></nav></footer>
+<footer><nav>{links}</nav><nav><a href="{prefix}support.html">{support}</a><a href="privacy.html">{privacy}</a></nav></footer>
 <script id="data" type="application/json">{params}</script>
 <script src="{prefix}assets/quiz.js"></script></body></html>'''
     Path(path).mkdir(exist_ok=True)
     (Path(path)/'index.html').write_text(html)
 Path('robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+domain+'sitemap.xml\n')
+policy.build(domain,paths,rows)
 extra=atlas_pages.build(domain,rows,paths,store)
 Path('sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{domain}{path}</loc></url>\n' for path in list(paths.values())+extra)+'</urlset>\n')
